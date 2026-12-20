@@ -1,0 +1,41 @@
+# Документы заказчика: каждый скачивает сам в data/original/, см. README.
+# В data/ игнорируется всё, кроме сгенерированных комплектов.
+data/*
+!data/synthetic/
+*.pdf
+*.docx
+*.xlsx
+
+# Сгенерированные комплекты и фикстуры тестов хранятся в git
+!data/synthetic/**
+!tests/fixtures/**
+# Файлы документации проекта: презентация, схемы; только без данных заказчика
+!docs/assets/**
+
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Кеш разбора, результаты прогонов
+.cache/
+cache/
+out/
+
+# Секреты и локальные настройки
+.env
+.env.*
+!.env.example
+# Образцы профилей настроек без настоящих адресов и ключей, например .env.local-cluster.example
+!.env.*.example
+.claude/settings.local.json
+
+# ОС и редакторы
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

@@ -1,0 +1,145 @@
+# Синтетические ответы по строкам PDF из eval.gen. Только счёт зависит от правки.
+invoices:
+  mini_clean:
+    doc_date: &invoice_date {raw: "31.10.2026", quote: "от 31.10.2026", line_ids: [1]}
+    total: {raw: "122 500,00", quote: "Всего к оплате: 122 500,00 руб.", line_ids: [13]}
+  mini_invoice_sum:
+    doc_date: *invoice_date
+    total: {raw: "127 500,00", quote: "Всего к оплате: 127 500,00 руб.", line_ids: [13]}
+
+classify:file: {kind: act}
+header:act:1:
+  doc_date: {raw: "31.10.2026", quote: "31.10.2026", line_ids: [3]}
+  fact_period: {raw: "с 01.10.2026 по 31.10.2026", quote: "с 01.10.2026 по 31.10.2026", line_ids: [6]}
+  total: &act_total {raw: "122 500,00", quote: "на сумму 122 500,00 руб.", line_ids: [21]}
+header:content_report:1:
+  period: {raw: "с 01.10.2026 по 31.10.2026", quote: "с 01.10.2026 по 31.10.2026", line_ids: [4]}
+header:fin_report:1:
+  period: {raw: "с 01.10.2026 по 31.10.2026", quote: "с 01.10.2026 по 31.10.2026", line_ids: [4]}
+  total: &fin_total {raw: "122 500,00", quote: "Итого 122 500,00 122 500,00 122 500,00", line_ids: [20]}
+
+tables:calculation:3:
+  total: {raw: "122 500,00", quote: "Итого 122 500,00", line_ids: [37]}
+  rows:
+    - line_ids: [33]
+      number: {raw: "1", quote: "1 Разработка", line_ids: [33]}
+      name: {raw: "Разработка программы семинара", quote: "Разработка программы семинара", line_ids: [33]}
+      qty: {raw: "1", quote: "ед. 1", line_ids: [33]}
+      price: &calc1 {raw: "40 000,00", quote: "40 000,00 40 000,00", line_ids: [33]}
+      amount: *calc1
+    - line_ids: [34]
+      number: {raw: "2", quote: "2 Подготовка", line_ids: [34]}
+      name: {raw: "Подготовка презентационных материалов", quote: "Подготовка презентационных материалов", line_ids: [34]}
+      qty: {raw: "12", quote: "шт. 12", line_ids: [34]}
+      price: {raw: "2 500,00", quote: "2 500,00", line_ids: [34]}
+      amount: {raw: "30 000,00", quote: "30 000,00", line_ids: [34]}
+    - line_ids: [35]
+      number: {raw: "3", quote: "3 Проведение", line_ids: [35]}
+      name: {raw: "Проведение онлайн-трансляции", quote: "Проведение онлайн-трансляции", line_ids: [35]}
+      qty: {raw: "4", quote: "час 4", line_ids: [35]}
+      price: {raw: "7 500,00", quote: "7 500,00", line_ids: [35]}
+      amount: {raw: "30 000,00", quote: "30 000,00", line_ids: [35]}
+    - line_ids: [36]
+      number: {raw: "4", quote: "4 Рассылка", line_ids: [36]}
+      name: {raw: "Рассылка приглашений участникам", quote: "Рассылка приглашений участникам", line_ids: [36]}
+      qty: {raw: "500", quote: "шт. 500", line_ids: [36]}
+      price: {raw: "45,00", quote: "45,00", line_ids: [36]}
+      amount: {raw: "22 500,00", quote: "22 500,00", line_ids: [36]}
+
+tables:act:1:
+  plan_total: {raw: "122 500,00", quote: "Итого 122 500,00", line_ids: [20]}
+  total: *act_total
+  rows:
+    - line_ids: [11, 12]
+      number: {raw: "1", quote: "1 Разработка", line_ids: [11]}
+      name: {raw: "Разработка программы семинара", quote: "Разработка программы", line_ids: [11, 12]}
+      plan_qty: {raw: "1", quote: "усл. 1", line_ids: [11]}
+      fact_qty: {raw: "1", quote: "40 000,00 1 40 000,00", line_ids: [11]}
+      plan_amount: &act1 {raw: "40 000,00", quote: "1 40 000,00 1 40 000,00 40 000,00", line_ids: [11]}
+      price: *act1
+      fact_amount: *act1
+    - line_ids: [13, 14, 15]
+      number: {raw: "2", quote: "2 Подготовка", line_ids: [13]}
+      name: {raw: "Подготовка презентационных материалов", quote: "Подготовка", line_ids: [13, 14, 15]}
+      plan_qty: {raw: "12", quote: "шт. 12", line_ids: [13]}
+      fact_qty: {raw: "12", quote: "12 2 500,00", line_ids: [13]}
+      price: {raw: "2 500,00", quote: "2 500,00", line_ids: [13]}
+      plan_amount: &act2 {raw: "30 000,00", quote: "30 000,00 12 2 500,00 30 000,00", line_ids: [13]}
+      fact_amount: *act2
+    - line_ids: [16, 17]
+      number: {raw: "3", quote: "3 Проведение", line_ids: [16]}
+      name: {raw: "Проведение онлайн-трансляции", quote: "Проведение онлайн-", line_ids: [16, 17]}
+      plan_qty: {raw: "4", quote: "час 4", line_ids: [16]}
+      fact_qty: {raw: "4", quote: "4 7 500,00", line_ids: [16]}
+      price: {raw: "7 500,00", quote: "7 500,00", line_ids: [16]}
+      plan_amount: &act3 {raw: "30 000,00", quote: "30 000,00 4 7 500,00 30 000,00", line_ids: [16]}
+      fact_amount: *act3
+    - line_ids: [18, 19]
+      number: {raw: "4", quote: "4 Рассылка", line_ids: [18]}
+      name: {raw: "Рассылка приглашений участникам", quote: "Рассылка приглашений", line_ids: [18, 19]}
+      plan_qty: {raw: "500", quote: "шт. 500", line_ids: [18]}
+      fact_qty: {raw: "500", quote: "500 45,00", line_ids: [18]}
+      price: {raw: "45,00", quote: "45,00", line_ids: [18]}
+      plan_amount: &act4 {raw: "22 500,00", quote: "22 500,00 500 45,00 22 500,00", line_ids: [18]}
+      fact_amount: *act4
+
+tables:fin_table:1:
+  accepted_heading: {raw: "к зачёту", quote: "к зачёту,", line_ids: [7]}
+  fact_total: *fin_total
+  total: *fin_total
+  rows:
+    - line_ids: [9, 10, 11]
+      number: {raw: "1", quote: "1 Разработка", line_ids: [9]}
+      name: {raw: "Разработка программы семинара", quote: "Разработка", line_ids: [9, 10, 11]}
+      plan_amount: &fin1 {raw: "40 000,00", quote: "40 000,00 40 000,00 40 000,00", line_ids: [9]}
+      fact_amount: *fin1
+      accepted_amount: *fin1
+    - line_ids: [12, 13, 14]
+      number: {raw: "2", quote: "2 Подготовка", line_ids: [12]}
+      name: {raw: "Подготовка презентационных материалов", quote: "Подготовка", line_ids: [12, 13, 14]}
+      plan_amount: &fin2 {raw: "30 000,00", quote: "30 000,00 30 000,00 30 000,00", line_ids: [12]}
+      fact_amount: *fin2
+      accepted_amount: *fin2
+    - line_ids: [15, 16]
+      number: {raw: "3", quote: "3 Проведение", line_ids: [15]}
+      name: {raw: "Проведение онлайн-трансляции", quote: "Проведение", line_ids: [15, 16]}
+      plan_amount: &fin3 {raw: "30 000,00", quote: "30 000,00 30 000,00 30 000,00", line_ids: [15]}
+      fact_amount: *fin3
+      accepted_amount: *fin3
+      pages_raw: {raw: "2", quote: "от 2", line_ids: [15]}
+      doc_refs:
+        - kind: payment_order
+          number: {raw: "101", quote: "№ 101", line_ids: [15]}
+          doc_date: {raw: "20.10.2026", quote: "20.10.2026", line_ids: [16]}
+    - line_ids: [17, 18, 19]
+      number: {raw: "4", quote: "4 Рассылка", line_ids: [17]}
+      name: {raw: "Рассылка приглашений участникам", quote: "Рассылка", line_ids: [17, 18, 19]}
+      plan_amount: &fin4 {raw: "22 500,00", quote: "22 500,00 22 500,00 22 500,00", line_ids: [17]}
+      fact_amount: *fin4
+      accepted_amount: *fin4
+      pages_raw: {raw: "3", quote: "от 3", line_ids: [17]}
+      doc_refs:
+        - kind: payment_order
+          number: {raw: "102", quote: "№ 102", line_ids: [17]}
+          doc_date: {raw: "16.10.2026", quote: "16.10.2026", line_ids: [18]}
+
+primary:payment_order:2:
+  number: {raw: "101", quote: "№ 101", line_ids: [23]}
+  doc_date: {raw: "20.10.2026", quote: "20.10.2026", line_ids: [24]}
+  amount: {raw: "30 000,00", quote: "Сумма: 30 000,00 руб.", line_ids: [25]}
+primary:payment_order:3:
+  number: {raw: "102", quote: "№ 102", line_ids: [31]}
+  doc_date: {raw: "16.10.2026", quote: "16.10.2026", line_ids: [32]}
+  amount: {raw: "22 500,00", quote: "Сумма: 22 500,00 руб.", line_ids: [33]}
+
+report:1:
+  sections:
+    - line_ids: [5, 6, 7]
+      title: {raw: "Разработка программы семинара", quote: "Разработка программы семинара", line_ids: [5]}
+    - line_ids: [8, 9]
+      title: {raw: "Подготовка презентационных материалов", quote: "Подготовка презентационных материалов", line_ids: [8]}
+    - line_ids: [10, 11, 12]
+      title: {raw: "Проведение онлайн-трансляции", quote: "Проведение онлайн-трансляции", line_ids: [10]}
+    - line_ids: [13, 14]
+      title: {raw: "Рассылка приглашений участникам", quote: "Рассылка приглашений участникам", line_ids: [13]}
+event_window:2: {stages: []}

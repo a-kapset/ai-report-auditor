@@ -1,0 +1,77 @@
+# Запуск через OpenRouter (без локальной модели), ключ берётся из .env:
+#   docker compose up -d --wait            интерфейс: http://127.0.0.1:8501
+#   docker compose run --rm app audit data/synthetic/<комплект> --out out/
+# С локальной моделью на видеокарте (нужна карта от 24 ГБ, задача 9.2):
+#   в .env LLM_BASE_URL=http://llm:8000/v1, LLM_PROVIDER пустой;
+#   docker compose --profile local-llm up -d --wait
+# Подробности: README.md, раздел «Запуск в Docker».
+
+name: ai-auditor
+
+services:
+  app:
+    build: .
+    image: ai-auditor-app:local
+    env_file:
+      - path: .env
+        required: false
+    environment:
+      CACHE_DIR: /app/cache
+    volumes:
+      - ./data:/app/data:ro
+      - ./out:/app/out
+      - cache:/app/cache
+    ports:
+      - "127.0.0.1:${APP_PORT:-8501}:8501"
+    healthcheck:
+      test:
+        - CMD
+        - python
+        - -c
+        - "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8501/_stcore/health', timeout=3)"
+      interval: 10s
+      timeout: 5s
+      retries: 6
+      start_period: 15s
+
+  llm:
+    profiles: ["local-llm"]
+    # Версия закреплена: обновление образа меняет ответы модели, это решается осознанно.
+    image: vllm/vllm-openai:v0.35.0
+    command:
+      - --model
+      - /models/${LLM_WEIGHTS:-Qwen3.6-35B-A3B-FP8}
+      - --served-model-name
+      - ${LLM_MODEL:-qwen/qwen3.6-35b-a3b}
+      - --gpu-memory-utilization
+      - "${VLLM_GPU_MEMORY:-0.9}"
+      - --max-model-len
+      - "${VLLM_MAX_MODEL_LEN:-32768}"
+    environment:
+      HF_HUB_OFFLINE: "1"
+      TRANSFORMERS_OFFLINE: "1"
+      VLLM_NO_USAGE_STATS: "1"
+      DO_NOT_TRACK: "1"
+    volumes:
+      - ${LLM_WEIGHTS_DIR:-./models}:/models:ro
+    ipc: host
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              device_ids: ["${VLLM_GPU:-0}"]
+              capabilities: [gpu]
+    healthcheck:
+      test:
+        - CMD
+        - python3
+        - -c
+        - "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8000/health', timeout=5)"
+      interval: 30s
+      timeout: 10s
+      retries: 60
+      start_period: 600s
+
+volumes:
+  cache:

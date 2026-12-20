@@ -1,0 +1,339 @@
+kit: d3_ok
+
+DocHeader:
+  - kind: upd
+    number: "70"
+    doc_date: "2026-05-20"
+    contract_number: "К26-55"
+    contract_date: "2026-03-24"
+    period: null
+    fact_period:
+      start: "2026-05-20"
+      end: "2026-05-20"
+    plan_total: null
+    fact_total: "10210878.00"
+    subtotal: "9724645.72"
+    deduction: null
+    vat_rate: "5"
+    vat: "486232.28"
+    total: "10210878.00"
+    currency: "RUB"
+
+  - kind: content_report
+    number: null
+    doc_date: null
+    contract_number: "К26-55"
+    contract_date: "2026-03-24"
+    period: null
+    fact_period: null
+    plan_total: null
+    fact_total: null
+    subtotal: null
+    deduction: null
+    vat_rate: null
+    vat: null
+    total: null
+    currency: "RUB"
+
+  - kind: fin_report
+    number: null
+    doc_date: null
+    contract_number: "К26-55"
+    contract_date: "2026-03-24"
+    period: null
+    fact_period: null
+    plan_total: "10210878.00"
+    fact_total: "10335844.14"
+    subtotal: "9843661.09"
+    deduction: null
+    vat_rate: "5"
+    vat: "492183.05"
+    total: "10210878.00"
+    currency: "RUB"
+
+WorkItem:
+  - number: "1"
+    name: "Аренда необорудованной выставочной площади"
+    unit: "кв.м."
+    qty: "126"
+    price: "62664.00"
+    amount: "7895664.00"
+    hours: null
+    rate: null
+
+  - number: "2"
+    name: "Конфигурация 3 открытые стороны (полуостров)"
+    unit: "кв.м."
+    qty: "42"
+    price: "9365.00"
+    amount: "393330.00"
+    hours: null
+    rate: null
+
+  - number: "3"
+    name: "Конфигурация 4 открытые стороны (остров)"
+    unit: "кв.м."
+    qty: "84"
+    price: "11706.00"
+    amount: "983304.00"
+    hours: null
+    rate: null
+
+  - number: "4"
+    name: "Организационный сбор участника (основной экспонент)"
+    unit: "услуга"
+    qty: "1"
+    price: "84700.00"
+    amount: "84700.00"
+    hours: null
+    rate: null
+
+  - number: "5"
+    name: "Регистрационный взнос за дополнительные компании"
+    unit: "услуга"
+    qty: "20"
+    price: "42694.00"
+    amount: "853880.00"
+    hours: null
+    rate: null
+
+ActRow:
+  - number: "1"
+    name: "Аренда необорудованной выставочной площади"
+    unit: "м2"
+    plan_qty: null
+    plan_amount: null
+    fact_qty: "126"
+    price: "59680.00"
+    fact_amount: "7895664.00"
+    fact_amount_net: "7519680.00"
+
+  - number: "2"
+    name: "Конфигурация 3 открытые стороны (полуостров)"
+    unit: "м2"
+    plan_qty: null
+    plan_amount: null
+    fact_qty: "42"
+    price: "8919.05"
+    fact_amount: "393330.00"
+    fact_amount_net: "374600.00"
+
+  - number: "3"
+    name: "Конфигурация 4 открытые стороны (остров)"
+    unit: "м2"
+    plan_qty: null
+    plan_amount: null
+    fact_qty: "84"
+    price: "11148.57"
+    fact_amount: "983304.00"
+    fact_amount_net: "936480.00"
+
+  - number: "4"
+    name: "Организационный сбор участника (основной экспонент)"
+    unit: "услуга"
+    plan_qty: null
+    plan_amount: null
+    fact_qty: "1"
+    price: "80666.67"
+    fact_amount: "84700.00"
+    fact_amount_net: "80666.67"
+
+  - number: "5"
+    name: "Регистрационный взнос за дополнительные компании"
+    unit: "услуга"
+    plan_qty: null
+    plan_amount: null
+    fact_qty: "20"
+    price: "40660.95"
+    fact_amount: "853880.00"
+    fact_amount_net: "813219.05"
+FinTableRow:
+  - number: "1"
+    name: "Аренда необорудованной выставочной площади"
+    unit: "кв.м."
+    qty_plan: "126"
+    qty_fact: "126"
+    plan_amount: "7895664.00"
+    fact_amount: "9843661.09"
+    accepted_amount: "10210878.00"
+    amount_group: "grp_1"
+    currency: "RUB"
+    doc_refs:
+      - kind: other
+        number: "SIAL-01"
+        doc_date: "2026-04-14"
+      - kind: other
+        number: "1"
+        doc_date: "2026-04-14"
+      - kind: invoice
+        number: "2026041601"
+        doc_date: "2026-04-16"
+      - kind: payment_order
+        number: "1"
+        doc_date: "2026-04-23"
+      - kind: act
+        number: null
+        doc_date: "2026-05-20"
+    pages: [3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19]
+    pages_raw: "3-19"
+
+  - number: "2"
+    name: "Конфигурация 3 открытые стороны (полуостров)"
+    unit: "кв.м."
+    qty_plan: "42"
+    qty_fact: "42"
+    plan_amount: "393330.00"
+    fact_amount: "9843661.09"
+    accepted_amount: "10210878.00"
+    amount_group: "grp_1"
+    currency: "RUB"
+    doc_refs:
+      - kind: other
+        number: "SIAL-01"
+        doc_date: "2026-04-14"
+      - kind: other
+        number: "1"
+        doc_date: "2026-04-14"
+      - kind: invoice
+        number: "2026041601"
+        doc_date: "2026-04-16"
+      - kind: payment_order
+        number: "1"
+        doc_date: "2026-04-23"
+      - kind: act
+        number: null
+        doc_date: "2026-05-20"
+    pages: [3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19]
+    pages_raw: "3-19"
+
+  - number: "3"
+    name: "Конфигурация 4 открытые стороны (остров)"
+    unit: "кв.м."
+    qty_plan: "84"
+    qty_fact: "84"
+    plan_amount: "983304.00"
+    fact_amount: "9843661.09"
+    accepted_amount: "10210878.00"
+    amount_group: "grp_1"
+    currency: "RUB"
+    doc_refs:
+      - kind: other
+        number: "SIAL-01"
+        doc_date: "2026-04-14"
+      - kind: other
+        number: "1"
+        doc_date: "2026-04-14"
+      - kind: invoice
+        number: "2026041601"
+        doc_date: "2026-04-16"
+      - kind: payment_order
+        number: "1"
+        doc_date: "2026-04-23"
+      - kind: act
+        number: null
+        doc_date: "2026-05-20"
+    pages: [3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19]
+    pages_raw: "3-19"
+
+  - number: "4"
+    name: "Организационный сбор участника (основной экспонент)"
+    unit: "услуга"
+    qty_plan: "1"
+    qty_fact: "1"
+    plan_amount: "84700.00"
+    fact_amount: "9843661.09"
+    accepted_amount: "10210878.00"
+    amount_group: "grp_1"
+    currency: "RUB"
+    doc_refs:
+      - kind: other
+        number: "SIAL-01"
+        doc_date: "2026-04-14"
+      - kind: other
+        number: "1"
+        doc_date: "2026-04-14"
+      - kind: invoice
+        number: "2026041601"
+        doc_date: "2026-04-16"
+      - kind: payment_order
+        number: "1"
+        doc_date: "2026-04-23"
+      - kind: act
+        number: null
+        doc_date: "2026-05-20"
+    pages: [3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19]
+    pages_raw: "3-19"
+
+  - number: "5"
+    name: "Регистрационный взнос за дополнительные компании"
+    unit: "услуга"
+    qty_plan: "20"
+    qty_fact: "20"
+    plan_amount: "853880.00"
+    fact_amount: "9843661.09"
+    accepted_amount: "10210878.00"
+    amount_group: "grp_1"
+    currency: "RUB"
+    doc_refs:
+      - kind: other
+        number: "SIAL-01"
+        doc_date: "2026-04-14"
+      - kind: other
+        number: "1"
+        doc_date: "2026-04-14"
+      - kind: invoice
+        number: "2026041601"
+        doc_date: "2026-04-16"
+      - kind: payment_order
+        number: "1"
+        doc_date: "2026-04-23"
+      - kind: act
+        number: null
+        doc_date: "2026-05-20"
+    pages: [3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19]
+    pages_raw: "3-19"
+
+LaborStatement: []
+
+PrimaryDoc:
+  - kind: other
+    number: "SIAL-01"
+    doc_date: "2026-04-14"
+    amount: "892169.33"
+    currency: "CNY"
+    pages: [3, 4, 5, 6, 7, 8, 9]
+
+  - kind: invoice
+    number: "2026041601"
+    doc_date: "2026-04-16"
+    amount: "892169.33"
+    currency: "CNY"
+    pages: [10, 11]
+
+  - kind: payment_order
+    number: "1"
+    doc_date: "2026-04-23"
+    amount: "892169.33"
+    currency: "CNY"
+    pages: [12, 13]
+
+  - kind: fx_rate
+    number: null
+    doc_date: "2026-04-16"
+    amount: "11.0334"
+    currency: "CNY"
+    pages: [14, 15]
+
+  - kind: act
+    number: null
+    doc_date: "2026-05-20"
+    amount: "892169.33"
+    currency: "CNY"
+    pages: [16, 17]
+
+  - kind: other
+    number: null
+    doc_date: null
+    amount: null
+    currency: "RUB"
+    pages: [18, 19]

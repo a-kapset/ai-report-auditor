@@ -1,0 +1,702 @@
+kit: d1_err
+
+DocHeader:
+  - kind: act
+    number: null
+    doc_date: "2025-11-30"
+    contract_number: "К25-174"
+    contract_date: "2025-07-11"
+    period:
+      start: "2025-11-01"
+      end: "2025-11-30"
+    fact_period:
+      start: "2025-12-01"
+      end: "2025-12-31"
+    plan_total: "7671500.00"
+    fact_total: "666500.00"
+    subtotal: "666500.00"
+    deduction: "70000.00"
+    vat_rate: "20"
+    vat: "99416.67"
+    total: "596500.00"
+    currency: "RUB"
+
+  - kind: invoice
+    number: "УТ-4620"
+    doc_date: "2025-11-10"
+    contract_number: "К25-174"
+    contract_date: "2025-07-11"
+    period:
+      start: "2025-10-01"
+      end: "2025-10-31"
+    fact_period: null
+    plan_total: null
+    fact_total: null
+    subtotal: "612816.94"
+    deduction: null
+    vat_rate: "20"
+    vat: "102136.16"
+    total: "612816.94"
+    currency: "RUB"
+
+  - kind: content_report
+    number: null
+    doc_date: null
+    contract_number: null
+    contract_date: null
+    period:
+      start: "2025-11-01"
+      end: "2025-11-30"
+    fact_period: null
+    plan_total: null
+    fact_total: null
+    subtotal: null
+    deduction: null
+    vat_rate: null
+    vat: null
+    total: null
+    currency: "RUB"
+
+  - kind: fin_report
+    number: null
+    doc_date: null
+    contract_number: "К25-174"
+    contract_date: "2025-07-11"
+    period:
+      start: "2025-11-01"
+      end: "2025-11-30"
+    fact_period: null
+    plan_total: "847000.00"
+    fact_total: "772000.00"
+    subtotal: null
+    deduction: null
+    vat_rate: null
+    vat: null
+    total: null
+    currency: "RUB"
+
+WorkItem:
+  - number: "1."
+    name: "Анализ продуктов Заказчика"
+    unit: "услуга"
+    qty: "1"
+    price: "210000.00"
+    amount: "210000.00"
+    hours: null
+    rate: null
+
+  - number: "2."
+    name: "Разработка карт коммуникаций"
+    unit: "услуга"
+    qty: "2"
+    price: "70000.00"
+    amount: "140000.00"
+    hours: null
+    rate: null
+
+  - number: "3."
+    name: "Разработка планов рассылок"
+    unit: "услуга"
+    qty: "10"
+    price: "24000.00"
+    amount: "240000.00"
+    hours: null
+    rate: null
+
+  - number: "4.1."
+    name: "кастомная форма"
+    unit: "шт."
+    qty: "1"
+    price: "38000.00"
+    amount: "38000.00"
+    hours: null
+    rate: null
+
+  - number: "4.2."
+    name: "шаблонная форма"
+    unit: "шт."
+    qty: "3"
+    price: "25000.00"
+    amount: "75000.00"
+    hours: null
+    rate: null
+
+  - number: "5."
+    name: "Ежемесячная оплата сервиса рассылок"
+    unit: "месяц"
+    qty: "10"
+    price: "250000.00"
+    amount: "2500000.00"
+    hours: null
+    rate: null
+
+  - number: "6."
+    name: "Разработка Мастер-шаблона для email-рассылок"
+    unit: "услуга"
+    qty: "1"
+    price: "142000.00"
+    amount: "142000.00"
+    hours: null
+    rate: null
+
+  - number: "7.1.1"
+    name: "Письмо на основе мастер-шаблона - Подготовка первого письма"
+    unit: "шт."
+    qty: "1"
+    price: "16000.00"
+    amount: "16000.00"
+    hours: null
+    rate: null
+
+  - number: "7.1.2"
+    name: "Письмо на основе мастер-шаблона - Разработка S письма (до 2-х блоков)"
+    unit: "шт."
+    qty: "10"
+    price: "12600.00"
+    amount: "126000.00"
+    hours: null
+    rate: null
+
+  - number: "7.1.3"
+    name: "Письмо на основе мастер-шаблона - Разработка M письма (до 4-х блоков)"
+    unit: "шт."
+    qty: "70"
+    price: "27500.00"
+    amount: "1925000.00"
+    hours: null
+    rate: null
+
+  - number: "7.1.4"
+    name: "Письмо на основе мастер-шаблона - Разработка L письма (до 8-х блоков)"
+    unit: "шт."
+    qty: "10"
+    price: "32300.00"
+    amount: "323000.00"
+    hours: null
+    rate: null
+
+  - number: "7.1.5"
+    name: "Кастомный дизайн и верстка - Разработка S письма (до 2-х блоков)"
+    unit: "шт."
+    qty: "5"
+    price: "15500.00"
+    amount: "77500.00"
+    hours: null
+    rate: null
+
+  - number: "7.1.6"
+    name: "Кастомный дизайн и верстка - Разработка M письма (до 4-х блоков)"
+    unit: "шт."
+    qty: "2"
+    price: "31500.00"
+    amount: "63000.00"
+    hours: null
+    rate: null
+
+  - number: "7.1.7."
+    name: "Кастомный дизайн и верстка - Разработка L письма (до 8-х блоков)"
+    unit: "шт."
+    qty: "2"
+    price: "62000.00"
+    amount: "124000.00"
+    hours: null
+    rate: null
+
+  - number: "7.2.1"
+    name: "Письмо на основе мастер-шаблона - Разработка S письма (до 2-х блоков)"
+    unit: "шт."
+    qty: "10"
+    price: "19200.00"
+    amount: "192000.00"
+    hours: null
+    rate: null
+
+  - number: "7.2.2"
+    name: "Письмо на основе мастер-шаблона - Разработка M письма (до 4-х блоков)"
+    unit: "шт."
+    qty: "25"
+    price: "31200.00"
+    amount: "780000.00"
+    hours: null
+    rate: null
+
+  - number: "7.2.3"
+    name: "Письмо на основе мастер-шаблона - Разработка L письма (до 8-х блоков)"
+    unit: "шт."
+    qty: "5"
+    price: "41000.00"
+    amount: "205000.00"
+    hours: null
+    rate: null
+
+  - number: "8."
+    name: "Техническая поддержка"
+    unit: "мес."
+    qty: "10"
+    price: "90000.00"
+    amount: "900000.00"
+    hours: null
+    rate: null
+
+ActRow:
+  - number: "1"
+    name: "Анализ продуктов Заказчика"
+    unit: "услуга"
+    plan_qty: "2"
+    plan_amount: "420000.00"
+    fact_qty: "0"
+    price: "210000.00"
+    fact_amount: "0.00"
+    fact_amount_net: null
+
+  - number: "2"
+    name: "Разработка карт коммуникаций"
+    unit: "услуга"
+    plan_qty: "2"
+    plan_amount: "140000.00"
+    fact_qty: "0"
+    price: "70000.00"
+    fact_amount: "0.00"
+    fact_amount_net: null
+
+  - number: "3"
+    name: "Разработка планов рассылок"
+    unit: "услуга"
+    plan_qty: "8"
+    plan_amount: "192000.00"
+    fact_qty: "1"
+    price: "24000.00"
+    fact_amount: "24000.00"
+    fact_amount_net: null
+
+  - number: "4.1"
+    name: "кастомная форма"
+    unit: "шт"
+    plan_qty: "2"
+    plan_amount: "76000.00"
+    fact_qty: "0"
+    price: "38000.00"
+    fact_amount: "0.00"
+    fact_amount_net: null
+
+  - number: "4.2"
+    name: "шаблонная форма"
+    unit: "шт"
+    plan_qty: "6"
+    plan_amount: "150000.00"
+    fact_qty: "0"
+    price: "25000.00"
+    fact_amount: "0.00"
+    fact_amount_net: null
+
+  - number: "5"
+    name: "Ежемесячная оплата сервиса рассылок"
+    unit: "месяц"
+    plan_qty: "8"
+    plan_amount: "2000000.00"
+    fact_qty: "1"
+    price: "250000.00"
+    fact_amount: "250000.00"
+    fact_amount_net: null
+
+  - number: "6"
+    name: "Разработка Мастер-шаблона для email-рассылок"
+    unit: "услуга"
+    plan_qty: "1"
+    plan_amount: "142000.00"
+    fact_qty: "0"
+    price: "142000.00"
+    fact_amount: "0.00"
+    fact_amount_net: null
+
+  - number: "7.1.1"
+    name: "Письмо на основе мастер-шаблона - Подготовка первого письма"
+    unit: "шт"
+    plan_qty: "1"
+    plan_amount: "16000.00"
+    fact_qty: "0"
+    price: "16000.00"
+    fact_amount: "0.00"
+    fact_amount_net: null
+
+  - number: "7.1.2"
+    name: "Письмо на основе мастер-шаблона - Разработка S письма (до 2-х блоков)"
+    unit: "шт"
+    plan_qty: "10"
+    plan_amount: "126000.00"
+    fact_qty: "0"
+    price: "12600.00"
+    fact_amount: "0.00"
+    fact_amount_net: null
+
+  - number: "7.1.3"
+    name: "Письмо на основе мастер-шаблона - Разработка M письма (до 4-х блоков)"
+    unit: "шт"
+    plan_qty: "70"
+    plan_amount: "1925000.00"
+    fact_qty: "11"
+    price: "27500.00"
+    fact_amount: "302500.00"
+    fact_amount_net: null
+
+  - number: "7.1.4"
+    name: "Письмо на основе мастер-шаблона - Разработка L письма (до 8-х блоков)"
+    unit: "шт"
+    plan_qty: "10"
+    plan_amount: "323000.00"
+    fact_qty: "0"
+    price: "32300.00"
+    fact_amount: "0.00"
+    fact_amount_net: null
+
+  - number: "7.1.5"
+    name: "Кастомный дизайн и верстка - Разработка S письма (до 2-х блоков)"
+    unit: "шт"
+    plan_qty: "5"
+    plan_amount: "77500.00"
+    fact_qty: "0"
+    price: "15500.00"
+    fact_amount: "0.00"
+    fact_amount_net: null
+
+  - number: "7.1.6"
+    name: "Кастомный дизайн и верстка - Разработка M письма (до 4-х блоков)"
+    unit: "шт"
+    plan_qty: "2"
+    plan_amount: "63000.00"
+    fact_qty: "0"
+    price: "31500.00"
+    fact_amount: "0.00"
+    fact_amount_net: null
+
+  - number: "7.1.7"
+    name: "Кастомный дизайн и верстка - Разработка L письма (до 8-х блоков)"
+    unit: "шт"
+    plan_qty: "2"
+    plan_amount: "124000.00"
+    fact_qty: "0"
+    price: "62000.00"
+    fact_amount: "0.00"
+    fact_amount_net: null
+
+  - number: "7.2.1"
+    name: "Письмо на основе мастер-шаблона - Разработка S письма (до 2-х блоков)"
+    unit: "шт"
+    plan_qty: "10"
+    plan_amount: "192000.00"
+    fact_qty: "0"
+    price: "19200.00"
+    fact_amount: "0.00"
+    fact_amount_net: null
+
+  - number: "7.2.2"
+    name: "Письмо на основе мастер-шаблона - Разработка M письма (до 4-х блоков)"
+    unit: "шт"
+    plan_qty: "25"
+    plan_amount: "780000.00"
+    fact_qty: "0"
+    price: "31200.00"
+    fact_amount: "0.00"
+    fact_amount_net: null
+
+  - number: "7.2.3"
+    name: "Письмо на основе мастер-шаблона - Разработка L письма (до 8-х блоков)"
+    unit: "шт"
+    plan_qty: "5"
+    plan_amount: "205000.00"
+    fact_qty: "0"
+    price: "41000.00"
+    fact_amount: "0.00"
+    fact_amount_net: null
+
+  - number: "8"
+    name: "Техническая поддержка"
+    unit: "месяц"
+    plan_qty: "8"
+    plan_amount: "720000.00"
+    fact_qty: "1"
+    price: "90000.00"
+    fact_amount: "90000.00"
+    fact_amount_net: null
+FinTableRow:
+  - number: "1"
+    name: "Ежемесячная оплата сервиса рассылок"
+    unit: "месяц"
+    qty_plan: "1"
+    qty_fact: null
+    plan_amount: "250000.00"
+    fact_amount: "175000.00"
+    accepted_amount: null
+    amount_group: null
+    currency: "RUB"
+    doc_refs:
+      - kind: offer
+        number: "БПСС-004377"
+        doc_date: "2025-07-03"
+      - kind: vat_invoice
+        number: "10983"
+        doc_date: "2025-11-30"
+      - kind: act
+        number: "10937"
+        doc_date: "2025-11-30"
+      - kind: invoice
+        number: "11095"
+        doc_date: "2025-11-30"
+      - kind: payment_order
+        number: null
+        doc_date: null
+      - kind: payment_order
+        number: "2309"
+        doc_date: "2025-11-21"
+    pages: [5]
+    pages_raw: "5"
+
+  - number: "2"
+    name: "Письмо на основе мастер-шаблона - Разработка M письма (до 4-х блоков)"
+    unit: "шт"
+    qty_plan: "6"
+    qty_fact: null
+    plan_amount: "165000.00"
+    fact_amount: "165000.00"
+    accepted_amount: null
+    amount_group: null
+    currency: "RUB"
+    doc_refs:
+      - kind: labor_statement
+        number: null
+        doc_date: "2025-11-28"
+      - kind: timesheet
+        number: null
+        doc_date: null
+      - kind: payment_order
+        number: "314"
+        doc_date: "2025-11-10"
+      - kind: payment_order
+        number: "2311"
+        doc_date: "2025-11-21"
+    pages: [5]
+    pages_raw: "5"
+
+  - number: "3"
+    name: "Кастомная форма лидогенерации"
+    unit: "шт"
+    qty_plan: "1"
+    qty_fact: null
+    plan_amount: "38000.00"
+    fact_amount: "38000.00"
+    accepted_amount: null
+    amount_group: null
+    currency: "RUB"
+    doc_refs:
+      - kind: labor_statement
+        number: null
+        doc_date: "2025-11-28"
+      - kind: timesheet
+        number: null
+        doc_date: null
+      - kind: payment_order
+        number: "314"
+        doc_date: "2025-11-10"
+      - kind: payment_order
+        number: "2311"
+        doc_date: "2025-11-21"
+    pages: [5]
+    pages_raw: "5"
+
+  - number: "4"
+    name: "Разработка карт коммуникаций"
+    unit: "услуга"
+    qty_plan: "1"
+    qty_fact: null
+    plan_amount: "70000.00"
+    fact_amount: "70000.00"
+    accepted_amount: null
+    amount_group: null
+    currency: "RUB"
+    doc_refs:
+      - kind: labor_statement
+        number: null
+        doc_date: "2025-11-28"
+      - kind: timesheet
+        number: null
+        doc_date: null
+      - kind: payment_order
+        number: "314"
+        doc_date: "2025-11-10"
+      - kind: payment_order
+        number: "2311"
+        doc_date: "2025-11-21"
+    pages: [5]
+    pages_raw: "5"
+
+  - number: "5"
+    name: "Анализ продуктов Заказчика"
+    unit: "услуга"
+    qty_plan: "1"
+    qty_fact: null
+    plan_amount: "210000.00"
+    fact_amount: "210000.00"
+    accepted_amount: null
+    amount_group: null
+    currency: "RUB"
+    doc_refs:
+      - kind: labor_statement
+        number: null
+        doc_date: "2025-11-28"
+      - kind: timesheet
+        number: null
+        doc_date: null
+      - kind: payment_order
+        number: "314"
+        doc_date: "2025-11-10"
+      - kind: payment_order
+        number: "2311"
+        doc_date: "2025-11-21"
+    pages: [7]
+    pages_raw: "7"
+
+  - number: "6"
+    name: "Разработка планов рассылок"
+    unit: "услуга"
+    qty_plan: "1"
+    qty_fact: null
+    plan_amount: "24000.00"
+    fact_amount: "24000.00"
+    accepted_amount: null
+    amount_group: null
+    currency: "RUB"
+    doc_refs:
+      - kind: labor_statement
+        number: null
+        doc_date: "2025-11-28"
+      - kind: timesheet
+        number: null
+        doc_date: null
+      - kind: payment_order
+        number: "314"
+        doc_date: "2025-11-10"
+      - kind: payment_order
+        number: "2311"
+        doc_date: "2025-11-21"
+    pages: [13]
+    pages_raw: "13"
+
+  - number: "7"
+    name: "Техническая поддержка"
+    unit: "месяц"
+    qty_plan: "1"
+    qty_fact: null
+    plan_amount: "90000.00"
+    fact_amount: "90000.00"
+    accepted_amount: null
+    amount_group: null
+    currency: "RUB"
+    doc_refs:
+      - kind: labor_statement
+        number: null
+        doc_date: "2025-11-28"
+      - kind: timesheet
+        number: null
+        doc_date: null
+      - kind: payment_order
+        number: "314"
+        doc_date: "2025-11-10"
+      - kind: payment_order
+        number: "2311"
+        doc_date: "2025-11-21"
+    pages: [14]
+    pages_raw: "14"
+
+LaborStatement:
+  - primary_doc_id: "primary:labor_statement:2025-12-15"
+    rows:
+      - rate: "715.17"
+        hours: "151"
+        amount: "107990.67"
+      - rate: "1203.38"
+        hours: "102"
+        amount: "122744.76"
+      - rate: "1203.38"
+        hours: "96"
+        amount: "115524.48"
+    total_net: "363416.67"
+    vat: "72683.33"
+    total_gross: "436100.00"
+
+PrimaryDoc:
+  - kind: timesheet
+    number: null
+    doc_date: "2025-10-31"
+    amount: null
+    currency: "RUB"
+    pages: [3, 4]
+
+  - kind: labor_statement
+    number: null
+    doc_date: "2025-12-15"
+    amount: "436100.00"
+    currency: "RUB"
+    pages: [5, 6]
+
+  - kind: payment_order
+    number: "314"
+    doc_date: "2025-11-10"
+    amount: "2687805.88"
+    currency: "RUB"
+    pages: [7]
+
+  - kind: payment_order
+    number: "2311"
+    doc_date: "2025-11-21"
+    amount: "11796158.67"
+    currency: "RUB"
+    pages: [8]
+
+  - kind: offer
+    number: "БПСС-002444"
+    doc_date: "2024-04-23"
+    amount: "120000.00"
+    currency: "RUB"
+    pages: [9]
+
+  - kind: act
+    number: "10937"
+    doc_date: "2025-11-30"
+    amount: "180000.00"
+    currency: "RUB"
+    pages: [10]
+
+  - kind: invoice
+    number: "11095"
+    doc_date: "2025-11-30"
+    amount: "183283.06"
+    currency: "RUB"
+    pages: [11]
+
+  - kind: vat_invoice
+    number: "10983"
+    doc_date: "2025-11-30"
+    amount: "180000.00"
+    currency: "RUB"
+    pages: [12, 13]
+
+  - kind: payment_order
+    number: "2309"
+    doc_date: "2025-11-21"
+    amount: "179008.35"
+    currency: "RUB"
+    pages: [14]
+
+  - kind: payment_order
+    number: "2118"
+    doc_date: "2025-10-29"
+    amount: "189007.42"
+    currency: "RUB"
+    pages: [15]
+
+  - kind: letter
+    number: "93"
+    doc_date: "2025-12-15"
+    amount: "176716.94"
+    currency: "RUB"
+    pages: [16]

@@ -1,0 +1,65 @@
+[project]
+name = "auditor"
+version = "0.1.0"
+description = "Первичная проверка отчётной документации подрядчиков"
+readme = "README.md"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    "pymupdf>=1.28,<2",
+    "openai>=3.68.0",
+    "pydantic>=2.14.4",
+    "pyyaml>=6.0.2",
+    "rapidfuzz>=3.14.7",
+    "paddleocr>=3.8,<4",
+    "paddlepaddle>=3.2.2,<3.3",
+    "setuptools>=84.2.1",
+    "jinja2>=3.1.6",
+    "streamlit>=1.68.0",
+    "pymorphy3==2.0.6",
+    "mcp>=2.3,<3",
+]
+
+[project.scripts]
+audit = "auditor.cli:main"
+
+[build-system]
+requires = ["uv_build>=0.13,<0.14"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "pre-commit>=4.7.0",
+    "pymupdf-fonts>=1.0.5",
+    "pytest>=9.2.0",
+    "ruff==0.17.7",
+    "ty==1.4.0",
+]
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"
+
+[tool.ruff.format]
+exclude = ["*.md"]  # блоки кода в документации выровнены вручную, контракты не переформатируем
+
+[tool.ruff.lint]
+# PLC2401 и PLC2403: имена и псевдонимы импорта только латиницей.
+select = ["E", "F", "I", "B", "UP", "D", "PLC2401", "PLC2403"]
+ignore = ["D105", "D107"]  # магические методы и __init__ описывает docstring класса
+
+[tool.ruff.lint.pydocstyle]
+convention = "google"
+
+[tool.ruff.lint.per-file-ignores]
+"tests/**" = ["D"]
+
+[tool.ty.src]
+include = ["src", "tests"]
+
+[tool.ty.environment]
+python-version = "3.12"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]  # пакет eval лежит в корне репозитория, тесты его импортируют
+addopts = ["--strict-markers"]

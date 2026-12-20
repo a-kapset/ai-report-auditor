@@ -1,0 +1,30 @@
+- id: mini_act_qty-1
+  kit: mini_act_qty
+  doc: акт
+  page: 1
+  type: B
+  channel: text
+  basis: С
+  text: Фактическое количество по строке 2 в акте 10, в финансовом отчёте 12, в содержательном отчёте 12.
+  core: true
+  check_id: B02
+- id: mini_act_qty-2
+  kit: mini_act_qty
+  doc: акт
+  page: 1
+  type: B
+  channel: text
+  basis: С
+  text: Фактическая стоимость по строке 2 в акте 25 000,00, в финансовом отчёте 30 000,00.
+  core: true
+  check_id: B02
+- id: mini_act_qty-3
+  kit: mini_act_qty
+  doc: акт
+  page: 1
+  type: B
+  channel: text
+  basis: С
+  text: Итог акта 117 500,00 не совпадает с суммой счёта 122 500,00 и суммой «принято к зачёту» в финансовом отчёте 122 500,00.
+  core: true
+  check_id: B01

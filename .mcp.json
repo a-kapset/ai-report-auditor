@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "auditor": {
+      "command": "uv",
+      "args": ["run", "--quiet", "python", "-m", "auditor.mcp"]
+    }
+  }
+}

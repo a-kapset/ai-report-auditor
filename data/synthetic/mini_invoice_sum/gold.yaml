@@ -1,0 +1,10 @@
+- id: mini_invoice_sum-1
+  kit: mini_invoice_sum
+  doc: счёт
+  page: 1
+  type: B
+  channel: text
+  basis: С
+  text: Сумма счёта 127 500,00 не совпадает с итогом акта 122 500,00 и суммой «принято к зачёту» в финансовом отчёте 122 500,00.
+  core: true
+  check_id: B01

@@ -1,0 +1,176 @@
+kit: d3_err
+
+DocHeader:
+  - kind: upd
+    number: "70"
+    doc_date: "2026-05-20"
+    contract_number: "К26-55"
+    contract_date: "2026-03-24"
+    period: null
+    fact_period:
+      start: "2026-05-20"
+      end: "2026-05-20"
+    plan_total: null
+    fact_total: "10210878.00"
+    subtotal: "9724645.71"
+    deduction: null
+    vat_rate: "5"
+    vat: "486232.29"
+    total: "10210878.00"
+    currency: "RUB"
+
+  - kind: content_report
+    number: null
+    doc_date: null
+    contract_number: "К26-55"
+    contract_date: "2026-03-18"
+    period: null
+    fact_period: null
+    plan_total: null
+    fact_total: null
+    subtotal: null
+    deduction: null
+    vat_rate: null
+    vat: null
+    total: null
+    currency: "RUB"
+
+  - kind: fin_report
+    number: null
+    doc_date: null
+    contract_number: "К26-55"
+    contract_date: "2026-03-18"
+    period: null
+    fact_period: null
+    plan_total: "10210878.00"
+    fact_total: "892169.33"
+    subtotal: null
+    deduction: null
+    vat_rate: null
+    vat: null
+    total: "892169.33"
+    currency: "CNY"
+
+WorkItem:
+  - number: "1"
+    name: "Аренда необорудованной выставочной площади"
+    unit: "кв.м."
+    qty: "126"
+    price: "62664.00"
+    amount: "7895664.00"
+    hours: null
+    rate: null
+
+  - number: "2"
+    name: "Конфигурация 3 открытые стороны (полуостров)"
+    unit: "кв.м."
+    qty: "42"
+    price: "9365.00"
+    amount: "393330.00"
+    hours: null
+    rate: null
+
+  - number: "3"
+    name: "Конфигурация 4 открытые стороны (остров)"
+    unit: "кв.м."
+    qty: "84"
+    price: "11706.00"
+    amount: "983304.00"
+    hours: null
+    rate: null
+
+  - number: "4"
+    name: "Организационный сбор участника (основной экспонент)"
+    unit: "услуга"
+    qty: "1"
+    price: "84700.00"
+    amount: "84700.00"
+    hours: null
+    rate: null
+
+  - number: "5"
+    name: "Регистрационный взнос за дополнительные компании"
+    unit: "услуга"
+    qty: "20"
+    price: "42694.00"
+    amount: "853880.00"
+    hours: null
+    rate: null
+
+ActRow:
+  - number: "1"
+    name: "Комплекс услуг по организации участия АНО «МЭЦ» на выставке «SIAL China 2026\""
+    unit: "усл. ед"
+    plan_qty: null
+    plan_amount: null
+    fact_qty: "1"
+    price: "9724645.71"
+    fact_amount: "10210878.00"
+    fact_amount_net: "9724645.71"
+FinTableRow:
+  - number: "3.1-3.5"
+    name: "Оказание услуг по организации участия в выставке «SIAL China 2026»"
+    unit: "Мероприятие"
+    qty_plan: "1"
+    qty_fact: "1"
+    plan_amount: "10210878.00"
+    fact_amount: "892169.33"
+    accepted_amount: "892169.33"
+    amount_group: null
+    currency: "CNY"
+    doc_refs:
+      - kind: other
+        number: "SIAL-01"
+        doc_date: "2026-04-14"
+      - kind: other
+        number: "1"
+        doc_date: "2026-04-14"
+      - kind: invoice
+        number: "2026041601"
+        doc_date: "2026-04-16"
+      - kind: payment_order
+        number: "1"
+        doc_date: "2026-04-23"
+      - kind: act
+        number: null
+        doc_date: "2026-05-20"
+    pages: [3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18]
+    pages_raw: "3-18"
+
+LaborStatement: []
+
+PrimaryDoc:
+  - kind: other
+    number: "SIAL-01"
+    doc_date: "2026-04-14"
+    amount: "892169.33"
+    currency: "CNY"
+    pages: [4, 5, 6, 7, 8, 9, 10]
+
+  - kind: invoice
+    number: "2026041601"
+    doc_date: "2026-04-16"
+    amount: "892169.33"
+    currency: "CNY"
+    pages: [11, 12]
+
+  - kind: payment_order
+    number: "1"
+    doc_date: "2026-04-23"
+    amount: "892169.33"
+    currency: "CNY"
+    pages: [13, 14]
+
+  - kind: act
+    number: null
+    doc_date: "2026-05-20"
+    amount: "892169.33"
+    currency: "CNY"
+    pages: [15, 16]
+
+  - kind: other
+    number: null
+    doc_date: null
+    amount: null
+    currency: "CNY"
+    pages: [17, 18]

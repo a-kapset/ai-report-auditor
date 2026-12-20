@@ -1,0 +1,36 @@
+# Проверки перед коммитом. Установка: uv run pre-commit install
+repos:
+  - repo: local
+    hooks:
+      - id: no-binary-documents
+        name: документы и изображения только в data/synthetic/, tests/fixtures/ и docs/assets/
+        language: fail
+        entry: >-
+          Документы и изображения допустимы только в data/synthetic/, tests/fixtures/
+          и docs/assets/, и только без данных заказчика. Файл:
+        files: (?i)\.(pdf|docx?|xlsx?|xlsm|pptx?|odt|ods|rtf|png|jpe?g|gif|bmp|tiff?|webp)$
+        exclude: ^(data/synthetic|tests/fixtures|docs/assets)/
+      - id: ruff-check
+        name: ruff check
+        language: system
+        entry: uv run ruff check .
+        pass_filenames: false
+        types_or: [python, pyi, toml]
+      - id: ruff-format
+        name: ruff format --check
+        language: system
+        entry: uv run ruff format --check .
+        pass_filenames: false
+        types_or: [python, pyi]
+      - id: ty
+        name: ty check
+        language: system
+        entry: uv run ty check
+        pass_filenames: false
+        types_or: [python, pyi, toml]
+      - id: pytest
+        name: pytest
+        language: system
+        entry: uv run pytest -q
+        pass_filenames: false
+        always_run: true

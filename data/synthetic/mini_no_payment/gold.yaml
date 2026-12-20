@@ -1,0 +1,10 @@
+- id: mini_no_payment-1
+  kit: mini_no_payment
+  doc: фо
+  page: 1
+  type: B
+  channel: text
+  basis: С
+  text: Платёжное поручение № 102 от 16.10.2026, названное в строке 4 финансового отчёта, в отчёте не найдено.
+  core: true
+  check_id: B04

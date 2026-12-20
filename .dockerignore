@@ -1,0 +1,15 @@
+# В контекст сборки не попадают документы заказчика, ключи, кеш и вывод:
+# образ копирует только pyproject.toml, uv.lock, README.md, src/ и rules/.
+.git
+.env
+.env.*
+.venv
+.cache
+cache
+out
+models
+data/original
+data/synthetic
+**/__pycache__
+.pytest_cache
+.ruff_cache

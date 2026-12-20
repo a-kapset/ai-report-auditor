@@ -1,0 +1,278 @@
+kit: d2_ok
+
+DocHeader:
+  - kind: act
+    number: null
+    doc_date: "2025-03-31"
+    contract_number: "М25-2-7"
+    contract_date: "2025-02-28"
+    period:
+      start: "2025-03-01"
+      end: "2025-03-31"
+    fact_period:
+      start: "2025-03-01"
+      end: "2025-03-31"
+    plan_total: "123428.57"
+    fact_total: "123428.57"
+    subtotal: "123428.57"
+    deduction: "0.00"
+    vat_rate: "0"
+    vat: "0.00"
+    total: "123428.57"
+    currency: "RUB"
+
+  - kind: invoice
+    number: "85"
+    doc_date: "2025-04-14"
+    contract_number: "М25-2-7"
+    contract_date: "2025-02-28"
+    period:
+      start: "2025-03-01"
+      end: "2025-03-31"
+    fact_period: null
+    plan_total: null
+    fact_total: null
+    subtotal: "123428.57"
+    deduction: null
+    vat_rate: "0"
+    vat: "0.00"
+    total: "123428.57"
+    currency: "RUB"
+
+  - kind: content_report
+    number: null
+    doc_date: null
+    contract_number: "М25-2-7"
+    contract_date: "2025-02-28"
+    period:
+      start: "2025-03-01"
+      end: "2025-03-31"
+    fact_period: null
+    plan_total: null
+    fact_total: null
+    subtotal: null
+    deduction: null
+    vat_rate: null
+    vat: null
+    total: null
+    currency: "RUB"
+
+  - kind: fin_report
+    number: null
+    doc_date: null
+    contract_number: "М25-2-7"
+    contract_date: "2025-02-28"
+    period:
+      start: "2025-03-01"
+      end: "2025-03-31"
+    fact_period: null
+    plan_total: "123428.57"
+    fact_total: "123546.00"
+    subtotal: null
+    deduction: null
+    vat_rate: null
+    vat: null
+    total: null
+    currency: "RUB"
+
+WorkItem:
+  - number: "2025 год"
+    name: "март"
+    unit: "месяц"
+    qty: "1"
+    price: null
+    amount: "123428.57"
+    hours: null
+    rate: null
+
+  - number: null
+    name: "апрель"
+    unit: "месяц"
+    qty: "1"
+    price: null
+    amount: "129306.12"
+    hours: null
+    rate: null
+
+  - number: null
+    name: "май"
+    unit: "месяц"
+    qty: "1"
+    price: null
+    amount: "105795.93"
+    hours: null
+    rate: null
+
+  - number: null
+    name: "июнь"
+    unit: "месяц"
+    qty: "1"
+    price: null
+    amount: "111673.47"
+    hours: null
+    rate: null
+
+  - number: null
+    name: "июль"
+    unit: "месяц"
+    qty: "1"
+    price: null
+    amount: "135183.67"
+    hours: null
+    rate: null
+
+  - number: null
+    name: "август"
+    unit: "месяц"
+    qty: "1"
+    price: null
+    amount: "123428.57"
+    hours: null
+    rate: null
+
+  - number: null
+    name: "сентябрь"
+    unit: "месяц"
+    qty: "1"
+    price: null
+    amount: "129306.12"
+    hours: null
+    rate: null
+
+  - number: null
+    name: "октябрь"
+    unit: "месяц"
+    qty: "1"
+    price: null
+    amount: "135183.67"
+    hours: null
+    rate: null
+
+  - number: null
+    name: "ноябрь"
+    unit: "месяц"
+    qty: "1"
+    price: null
+    amount: "111673.47"
+    hours: null
+    rate: null
+
+  - number: null
+    name: "декабрь"
+    unit: "месяц"
+    qty: "1"
+    price: null
+    amount: "129306.12"
+    hours: null
+    rate: null
+
+  - number: "2026 год"
+    name: "январь"
+    unit: "месяц"
+    qty: "1"
+    price: null
+    amount: "94040.82"
+    hours: null
+    rate: null
+
+  - number: null
+    name: "февраль"
+    unit: "месяц"
+    qty: "1"
+    price: null
+    amount: "111673.47"
+    hours: null
+    rate: null
+
+ActRow:
+  - number: null
+    name: "Оказание услуг по сервисному (системному) обслуживанию Личного кабинета заявителя и мобильного приложения в марте 2025 года."
+    unit: "месяц"
+    plan_qty: "1"
+    plan_amount: "123428.57"
+    fact_qty: "1"
+    price: "123428.57"
+    fact_amount: "123428.57"
+    fact_amount_net: null
+
+FinTableRow:
+  - number: "1"
+    name: "Оказание услуг по сервисному (системному) обслуживанию Личного кабинета заявителя и мобильного приложения в марте 2025 года."
+    unit: "Месяц"
+    qty_plan: "1"
+    qty_fact: null
+    plan_amount: "123428.57"
+    fact_amount: "123546.00"
+    accepted_amount: null
+    amount_group: null
+    currency: "RUB"
+    doc_refs:
+      - kind: labor_statement
+        number: null
+        doc_date: "2025-04-14"
+      - kind: timesheet
+        number: "000ЗК-000003"
+        doc_date: "2025-03-31"
+      - kind: payment_order
+        number: "47"
+        doc_date: "2025-03-20"
+      - kind: payment_order
+        number: "50"
+        doc_date: "2025-03-28"
+      - kind: payment_order
+        number: "59"
+        doc_date: "2025-04-04"
+    pages: [4]
+    pages_raw: "4"
+
+LaborStatement:
+  - primary_doc_id: "primary:labor_statement:2025-04-14"
+    rows:
+      - rate: "2357.00"
+        hours: "15"
+        amount: "35355.00"
+      - rate: "594.00"
+        hours: "84"
+        amount: "49896.00"
+      - rate: "555.00"
+        hours: "69"
+        amount: "38295.00"
+    total_net: "123546.00"
+    vat: null
+    total_gross: "123546.00"
+
+PrimaryDoc:
+  - kind: labor_statement
+    number: null
+    doc_date: "2025-04-14"
+    amount: "123546.00"
+    currency: "RUB"
+    pages: [4]
+
+  - kind: timesheet
+    number: "000ЗК-000003"
+    doc_date: "2025-03-31"
+    amount: null
+    currency: "RUB"
+    pages: [5]
+
+  - kind: payment_order
+    number: "47"
+    doc_date: "2025-03-20"
+    amount: "642347.00"
+    currency: "RUB"
+    pages: [6]
+
+  - kind: payment_order
+    number: "59"
+    doc_date: "2025-04-04"
+    amount: "700723.00"
+    currency: "RUB"
+    pages: [7]
+
+  - kind: payment_order
+    number: "50"
+    doc_date: "2025-03-28"
+    amount: "350000.00"
+    currency: "RUB"
+    pages: [8]

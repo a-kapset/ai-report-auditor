@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<title>Что извлечено: комплект {{ kit_id }}</title>
+<style>
+  body { font-family: system-ui, sans-serif; margin: 2rem auto; max-width: 80rem; padding: 0 1rem; color: #1d1d1f; }
+  h1 { font-size: 1.5rem; }
+  h2 { font-size: 1.25rem; margin-top: 2rem; border-bottom: 1px solid #ccc; }
+  h3 { font-size: 1.05rem; margin: 1rem 0 0.25rem; }
+  h4 { font-size: 0.95rem; margin: 0.75rem 0 0.25rem; color: #333; }
+  table { border-collapse: collapse; width: 100%; margin: 0.25rem 0 0.75rem; font-size: 0.9rem; }
+  th, td { border: 1px solid #ddd; padding: 0.25rem 0.5rem; text-align: left; vertical-align: top; }
+  th { background: #f5f5f5; }
+  .quote { font-family: ui-monospace, monospace; }
+  tr.ungrounded { background: #fff3e0; }
+  tr.absent { color: #777; }
+  .meta { color: #555; }
+</style>
+</head>
+<body>
+<h1>Что извлечено: комплект {{ kit_id }}</h1>
+<p><a href="report.html">Отчёт с замечаниями</a></p>
+<p class="meta">Значения со статусом «без цитаты» выделены цветом: модель их вернула, но цитата в документе не найдена, и проверки их не сравнивают. «Не найдено» значит, что значения нет в прочитанном тексте.</p>
+<h2>Комплект</h2>
+<table>
+  <thead><tr><th>Поле</th><th>Значение</th><th>Как написано</th><th>Статус</th><th>Цитата</th><th>Страница</th></tr></thead>
+  <tbody>
+  {% for f in period + event_window %}
+    <tr class="{{ f.status }}"><td>{{ f.name }}</td><td>{{ f.value }}</td><td>{{ f.raw }}</td><td>{{ f.status_label }}</td><td class="quote">{{ f.quote }}</td><td>{{ f.page }}</td></tr>
+  {% endfor %}
+    <tr><td>Редакция регламента</td><td>{{ edition }}</td><td></td><td></td><td></td><td></td></tr>
+    <tr><td>Связей между сущностями</td><td>{{ links }}</td><td></td><td></td><td></td><td></td></tr>
+  </tbody>
+</table>
+{% for doc in documents %}
+<section class="document" data-doc="{{ doc.doc_id }}">
+  <h2>{{ doc.file }}, {{ doc.kind }}</h2>
+  <p class="meta">Идентификатор {{ doc.doc_id }}. Страниц: {{ doc.pages }}, из них не прочитано: {{ doc.unreadable }}. Значений подтверждено: {{ doc.counts.grounded }}, без цитаты: {{ doc.counts.ungrounded }}, не найдено: {{ doc.counts.absent }}.</p>
+  {% if doc.segments %}<p class="meta">Части файла: {{ doc.segments | join("; ") }}.</p>{% endif %}
+  {% if doc.groups %}
+  {% for title, entities in doc.groups %}
+  <h3>{{ title }}</h3>
+  {% for entity in entities %}
+  <h4>{{ entity.id }}, с. {{ entity.pages }}</h4>
+  <table>
+    <thead><tr><th>Поле</th><th>Значение</th><th>Как написано</th><th>Статус</th><th>Цитата</th><th>Страница</th></tr></thead>
+    <tbody>
+    {% for f in entity.fields %}
+      <tr class="{{ f.status or 'plain' }}"><td>{{ f.name }}</td><td>{{ f.value }}</td><td>{{ f.raw }}</td><td>{{ f.status_label }}</td><td class="quote">{{ f.quote }}</td><td>{{ f.page }}</td></tr>
+    {% endfor %}
+    </tbody>
+  </table>
+  {% endfor %}
+  {% endfor %}
+  {% else %}
+  <p class="meta">Из документа ничего не извлечено.</p>
+  {% endif %}
+</section>
+{% endfor %}
+</body>
+</html>

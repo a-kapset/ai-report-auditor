@@ -1,0 +1,32 @@
+# Пакет эталона -> файлы комплекта относительно корня данных (data/original/, раскладка в README.md).
+# Комплект для системы = договор с ТЗ и калькуляцией + папка отчётного пакета.
+# accepted: true у принятых пакетов: на них система должна молчать (контроль ложных срабатываний).
+# Если у вас файл договора называется иначе, поправьте путь: скрипт оценки назовёт путь, которого нет.
+# amendments (необязательно): допсоглашения к договору, копируются в комплект. Файла нет: предупреждение, не ошибка.
+
+d1_err:
+  contract: "Договор 1/Договор 1.pdf"
+  amendments: ["Договор 1/Dopolnitelnoe_soglashenie__1.pdf"]
+  package: "Договор 1/С ошибками"
+  accepted: false
+d1_ok:
+  contract: "Договор 1/Договор 1.pdf"
+  amendments: ["Договор 1/Dopolnitelnoe_soglashenie__1.pdf"]
+  package: "Договор 1/Принятый"
+  accepted: true
+d2_err:
+  contract: "Договор 2/Договор 2.pdf"
+  package: "Договор 2/С ошибками"
+  accepted: false
+d2_ok:
+  contract: "Договор 2/Договор 2.pdf"
+  package: "Договор 2/Принятый"
+  accepted: true
+d3_err:
+  contract: "Договор 3/Договор 3.pdf"
+  package: "Договор 3/С ошибками"
+  accepted: false
+d3_ok:
+  contract: "Договор 3/Договор 3.pdf"
+  package: "Договор 3/Принятый"
+  accepted: true

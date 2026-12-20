@@ -1,0 +1,974 @@
+# pairs.yaml — набор пар для оценки сопоставления
+# Формат соответствует eval/matching.py
+# 
+# kind: calc_act | calc_fin | docref_primary
+# left/right: номера позиций как в исходных PDF (строки, с точками для вложенных)
+# same: true = одна и та же позиция, false = разные позиции
+# hard: true = трудный отрицательный (одна буква/токен различия)
+
+pairs:
+  # ===== Договор 1, принятый комплект (d1_ok) =====
+  # calc_act: калькуляция ↔ акт
+  - kit: d1_ok
+    kind: calc_act
+    left: "1"
+    right: "1"
+    same: true
+    hard: false
+  - kit: d1_ok
+    kind: calc_act
+    left: "2"
+    right: "2"
+    same: true
+    hard: false
+  - kit: d1_ok
+    kind: calc_act
+    left: "3"
+    right: "3"
+    same: true
+    hard: false
+  - kit: d1_ok
+    kind: calc_act
+    left: "4.1"
+    right: "4.1"
+    same: true
+    hard: false
+  - kit: d1_ok
+    kind: calc_act
+    left: "4.2"
+    right: "4.2"
+    same: true
+    hard: false
+  - kit: d1_ok
+    kind: calc_act
+    left: "5"
+    right: "5"
+    same: true
+    hard: false
+  - kit: d1_ok
+    kind: calc_act
+    left: "6"
+    right: "6"
+    same: true
+    hard: false
+  - kit: d1_ok
+    kind: calc_act
+    left: "7.1.1"
+    right: "7.1.1"
+    same: true
+    hard: false
+  - kit: d1_ok
+    kind: calc_act
+    left: "7.1.2"
+    right: "7.1.2"
+    same: true
+    hard: false
+  - kit: d1_ok
+    kind: calc_act
+    left: "7.1.3"
+    right: "7.1.3"
+    same: true
+    hard: false
+  - kit: d1_ok
+    kind: calc_act
+    left: "7.1.4"
+    right: "7.1.4"
+    same: true
+    hard: false
+  - kit: d1_ok
+    kind: calc_act
+    left: "7.1.5"
+    right: "7.1.5"
+    same: true
+    hard: false
+  - kit: d1_ok
+    kind: calc_act
+    left: "7.1.6"
+    right: "7.1.6"
+    same: true
+    hard: false
+  - kit: d1_ok
+    kind: calc_act
+    left: "7.1.7"
+    right: "7.1.7"
+    same: true
+    hard: false
+
+  # calc_act: трудные отрицательные (разные позиции)
+  - kit: d1_ok
+    kind: calc_act
+    left: "7.1.2"
+    right: "7.1.3"
+    same: false
+    hard: true
+  - kit: d1_ok
+    kind: calc_act
+    left: "7.1.3"
+    right: "7.1.4"
+    same: false
+    hard: true
+  - kit: d1_ok
+    kind: calc_act
+    left: "7.1.5"
+    right: "7.1.7"
+    same: false
+    hard: true
+  - kit: d1_ok
+    kind: calc_act
+    left: "7.1.2"
+    right: "7.1.5"
+    same: false
+    hard: true
+  - kit: d1_ok
+    kind: calc_act
+    left: "6"
+    right: "7"
+    same: false
+    hard: true
+  - kit: d1_ok
+    kind: calc_act
+    left: "7.1.1"
+    right: "7.1.2"
+    same: false
+    hard: true
+  - kit: d1_ok
+    kind: calc_act
+    left: "4.1"
+    right: "4.2"
+    same: false
+    hard: true
+  - kit: d1_ok
+    kind: calc_act
+    left: "1"
+    right: "2"
+    same: false
+    hard: true
+  - kit: d1_ok
+    kind: calc_act
+    left: "2"
+    right: "3"
+    same: false
+    hard: true
+  - kit: d1_ok
+    kind: calc_act
+    left: "3"
+    right: "5"
+    same: false
+    hard: true
+
+  # calc_fin: калькуляция ↔ фин.таблица
+  - kit: d1_ok
+    kind: calc_fin
+    left: "5"
+    right: "1"
+    same: true
+    hard: false
+  - kit: d1_ok
+    kind: calc_fin
+    left: "7.1.3"
+    right: "2"
+    same: true
+    hard: false
+  - kit: d1_ok
+    kind: calc_fin
+    left: "4.1"
+    right: "3"
+    same: true
+    hard: false
+  - kit: d1_ok
+    kind: calc_fin
+    left: "2"
+    right: "4"
+    same: true
+    hard: false
+  - kit: d1_ok
+    kind: calc_fin
+    left: "1"
+    right: "5"
+    same: true
+    hard: false
+  - kit: d1_ok
+    kind: calc_fin
+    left: "3"
+    right: "6"
+    same: true
+    hard: false
+
+  # calc_fin: трудные отрицательные
+  - kit: d1_ok
+    kind: calc_fin
+    left: "7.1.2"
+    right: "7.1.3"
+    same: false
+    hard: true
+  - kit: d1_ok
+    kind: calc_fin
+    left: "7.1.3"
+    right: "7.1.4"
+    same: false
+    hard: true
+  - kit: d1_ok
+    kind: calc_fin
+    left: "1"
+    right: "2"
+    same: false
+    hard: true
+  - kit: d1_ok
+    kind: calc_fin
+    left: "2"
+    right: "3"
+    same: false
+    hard: true
+  - kit: d1_ok
+    kind: calc_fin
+    left: "4.1"
+    right: "4.2"
+    same: false
+    hard: true
+
+  # docref_primary: ссылка в фин.таблице ↔ первичный документ
+  - kit: d1_ok
+    kind: docref_primary
+    left: "БПСС-004377"
+    right: "БПСС-004377"
+    same: true
+    hard: false
+  - kit: d1_ok
+    kind: docref_primary
+    left: "10983"
+    right: "10983"
+    same: true
+    hard: false
+  - kit: d1_ok
+    kind: docref_primary
+    left: "10937"
+    right: "10937"
+    same: true
+    hard: false
+  - kit: d1_ok
+    kind: docref_primary
+    left: "11095"
+    right: "11095"
+    same: true
+    hard: false
+  - kit: d1_ok
+    kind: docref_primary
+    left: "2311"
+    right: "2311"
+    same: true
+    hard: false
+
+  # docref_primary: трудные отрицательные
+  - kit: d1_ok
+    kind: docref_primary
+    left: "БПСС-004377"
+    right: "10983"
+    same: false
+    hard: true
+  - kit: d1_ok
+    kind: docref_primary
+    left: "10937"
+    right: "11095"
+    same: false
+    hard: true
+  - kit: d1_ok
+    kind: docref_primary
+    left: "2309"
+    right: "2311"
+    same: false
+    hard: true
+  - kit: d1_ok
+    kind: docref_primary
+    left: "28.11.2025"
+    right: "29.12.2025"
+    same: false
+    hard: true
+  - kit: d1_ok
+    kind: docref_primary
+    left: "314"
+    right: "349"
+    same: false
+    hard: true
+
+  # ===== Договор 1, комплект с ошибками (d1_err) =====
+  # calc_act
+  - kit: d1_err
+    kind: calc_act
+    left: "1"
+    right: "1"
+    same: true
+    hard: false
+  - kit: d1_err
+    kind: calc_act
+    left: "3"
+    right: "3"
+    same: true
+    hard: false
+  - kit: d1_err
+    kind: calc_act
+    left: "4.1"
+    right: "4.1"
+    same: true
+    hard: false
+  - kit: d1_err
+    kind: calc_act
+    left: "4.2"
+    right: "4.2"
+    same: true
+    hard: false
+  - kit: d1_err
+    kind: calc_act
+    left: "5"
+    right: "5"
+    same: true
+    hard: false
+  - kit: d1_err
+    kind: calc_act
+    left: "6"
+    right: "6"
+    same: true
+    hard: false
+  - kit: d1_err
+    kind: calc_act
+    left: "7.1.1"
+    right: "7.1.1"
+    same: true
+    hard: false
+  - kit: d1_err
+    kind: calc_act
+    left: "7.1.2"
+    right: "7.1.2"
+    same: true
+    hard: false
+  - kit: d1_err
+    kind: calc_act
+    left: "7.1.3"
+    right: "7.1.3"
+    same: true
+    hard: false
+  - kit: d1_err
+    kind: calc_act
+    left: "7.1.5"
+    right: "7.1.5"
+    same: true
+    hard: false
+
+  # calc_act: трудные отрицательные
+  - kit: d1_err
+    kind: calc_act
+    left: "7.1.2"
+    right: "7.1.3"
+    same: false
+    hard: true
+  - kit: d1_err
+    kind: calc_act
+    left: "7.1.3"
+    right: "7.1.4"
+    same: false
+    hard: true
+  - kit: d1_err
+    kind: calc_act
+    left: "6"
+    right: "7"
+    same: false
+    hard: true
+  - kit: d1_err
+    kind: calc_act
+    left: "4.1"
+    right: "4.2"
+    same: false
+    hard: true
+  - kit: d1_err
+    kind: calc_act
+    left: "1"
+    right: "5"
+    same: false
+    hard: true
+
+  # calc_fin
+  - kit: d1_err
+    kind: calc_fin
+    left: "5"
+    right: "1"
+    same: true
+    hard: false
+  - kit: d1_err
+    kind: calc_fin
+    left: "7.1.3"
+    right: "2"
+    same: true
+    hard: false
+  - kit: d1_err
+    kind: calc_fin
+    left: "4.1"
+    right: "3"
+    same: true
+    hard: false
+  - kit: d1_err
+    kind: calc_fin
+    left: "2"
+    right: "4"
+    same: true
+    hard: false
+  - kit: d1_err
+    kind: calc_fin
+    left: "1"
+    right: "5"
+    same: true
+    hard: false
+
+  # calc_fin: трудные отрицательные
+  - kit: d1_err
+    kind: calc_fin
+    left: "7.1.2"
+    right: "7.1.3"
+    same: false
+    hard: true
+  - kit: d1_err
+    kind: calc_fin
+    left: "1"
+    right: "2"
+    same: false
+    hard: true
+  - kit: d1_err
+    kind: calc_fin
+    left: "5"
+    right: "7"
+    same: false
+    hard: true
+  - kit: d1_err
+    kind: calc_fin
+    left: "4.1"
+    right: "4.2"
+    same: false
+    hard: true
+  - kit: d1_err
+    kind: calc_fin
+    left: "2"
+    right: "3"
+    same: false
+    hard: true
+
+  # docref_primary
+  - kit: d1_err
+    kind: docref_primary
+    left: "14.04.2025"
+    right: "14.04.2025"
+    same: true
+    hard: false
+  - kit: d1_err
+    kind: docref_primary
+    left: "0003К-000003"
+    right: "0003К-000003"
+    same: true
+    hard: false
+  - kit: d1_err
+    kind: docref_primary
+    left: "47"
+    right: "47"
+    same: true
+    hard: false
+
+  # docref_primary: трудные отрицательные
+  - kit: d1_err
+    kind: docref_primary
+    left: "47"
+    right: "50"
+    same: false
+    hard: true
+  - kit: d1_err
+    kind: docref_primary
+    left: "50"
+    right: "59"
+    same: false
+    hard: true
+
+  # ===== Договор 2, принятый комплект (d2_ok) =====
+  # calc_act
+  - kit: d2_ok
+    kind: calc_act
+    left: "1"
+    right: "1"
+    same: true
+    hard: false
+  - kit: d2_ok
+    kind: calc_act
+    left: "2"
+    right: "2"
+    same: true
+    hard: false
+  - kit: d2_ok
+    kind: calc_act
+    left: "3"
+    right: "3"
+    same: true
+    hard: false
+  - kit: d2_ok
+    kind: calc_act
+    left: "4"
+    right: "4"
+    same: true
+    hard: false
+  - kit: d2_ok
+    kind: calc_act
+    left: "5"
+    right: "5"
+    same: true
+    hard: false
+
+  # calc_act: трудные отрицательные (разные месяцы)
+  - kit: d2_ok
+    kind: calc_act
+    left: "1"
+    right: "2"
+    same: false
+    hard: true
+  - kit: d2_ok
+    kind: calc_act
+    left: "2"
+    right: "3"
+    same: false
+    hard: true
+  - kit: d2_ok
+    kind: calc_act
+    left: "3"
+    right: "4"
+    same: false
+    hard: true
+  - kit: d2_ok
+    kind: calc_act
+    left: "4"
+    right: "5"
+    same: false
+    hard: true
+  - kit: d2_ok
+    kind: calc_act
+    left: "1"
+    right: "6"
+    same: false
+    hard: true
+
+  # calc_fin
+  - kit: d2_ok
+    kind: calc_fin
+    left: "1"
+    right: "1"
+    same: true
+    hard: false
+  - kit: d2_ok
+    kind: calc_fin
+    left: "2"
+    right: "2"
+    same: true
+    hard: false
+  - kit: d2_ok
+    kind: calc_fin
+    left: "3"
+    right: "3"
+    same: true
+    hard: false
+  - kit: d2_ok
+    kind: calc_fin
+    left: "4"
+    right: "4"
+    same: true
+    hard: false
+  - kit: d2_ok
+    kind: calc_fin
+    left: "5"
+    right: "5"
+    same: true
+    hard: false
+
+  # calc_fin: трудные отрицательные
+  - kit: d2_ok
+    kind: calc_fin
+    left: "1"
+    right: "2"
+    same: false
+    hard: true
+  - kit: d2_ok
+    kind: calc_fin
+    left: "2"
+    right: "3"
+    same: false
+    hard: true
+  - kit: d2_ok
+    kind: calc_fin
+    left: "3"
+    right: "4"
+    same: false
+    hard: true
+  - kit: d2_ok
+    kind: calc_fin
+    left: "4"
+    right: "5"
+    same: false
+    hard: true
+  - kit: d2_ok
+    kind: calc_fin
+    left: "1"
+    right: "6"
+    same: false
+    hard: true
+
+  # docref_primary
+  - kit: d2_ok
+    kind: docref_primary
+    left: "14.04.2025"
+    right: "14.04.2025"
+    same: true
+    hard: false
+  - kit: d2_ok
+    kind: docref_primary
+    left: "0003К-000003"
+    right: "0003К-000003"
+    same: true
+    hard: false
+  - kit: d2_ok
+    kind: docref_primary
+    left: "47"
+    right: "47"
+    same: true
+    hard: false
+
+  # docref_primary: трудные отрицательные
+  - kit: d2_ok
+    kind: docref_primary
+    left: "47"
+    right: "50"
+    same: false
+    hard: true
+  - kit: d2_ok
+    kind: docref_primary
+    left: "50"
+    right: "59"
+    same: false
+    hard: true
+
+  # ===== Договор 2, комплект с ошибками (d2_err) =====
+  # calc_act
+  - kit: d2_err
+    kind: calc_act
+    left: "1"
+    right: "1"
+    same: true
+    hard: false
+  - kit: d2_err
+    kind: calc_act
+    left: "2"
+    right: "2"
+    same: true
+    hard: false
+  - kit: d2_err
+    kind: calc_act
+    left: "3"
+    right: "3"
+    same: true
+    hard: false
+  - kit: d2_err
+    kind: calc_act
+    left: "4"
+    right: "4"
+    same: true
+    hard: false
+  - kit: d2_err
+    kind: calc_act
+    left: "5"
+    right: "5"
+    same: true
+    hard: false
+
+  # calc_fin
+  - kit: d2_err
+    kind: calc_fin
+    left: "1"
+    right: "1"
+    same: true
+    hard: false
+  - kit: d2_err
+    kind: calc_fin
+    left: "2"
+    right: "2"
+    same: true
+    hard: false
+  - kit: d2_err
+    kind: calc_fin
+    left: "3"
+    right: "3"
+    same: true
+    hard: false
+  - kit: d2_err
+    kind: calc_fin
+    left: "4"
+    right: "4"
+    same: true
+    hard: false
+  - kit: d2_err
+    kind: calc_fin
+    left: "5"
+    right: "5"
+    same: true
+    hard: false
+
+  # docref_primary
+  - kit: d2_err
+    kind: docref_primary
+    left: "14.04.2025"
+    right: "14.04.2025"
+    same: true
+    hard: false
+  - kit: d2_err
+    kind: docref_primary
+    left: "0003К-000003"
+    right: "0003К-000003"
+    same: true
+    hard: false
+  - kit: d2_err
+    kind: docref_primary
+    left: "47"
+    right: "47"
+    same: true
+    hard: false
+  - kit: d2_err
+    kind: docref_primary
+    left: "50"
+    right: "50"
+    same: true
+    hard: false
+  - kit: d2_err
+    kind: docref_primary
+    left: "59"
+    right: "59"
+    same: true
+    hard: false
+
+  # ===== Договор 3, принятый комплект (d3_ok) =====
+  # calc_act (калькуляция ↔ УПД)
+  - kit: d3_ok
+    kind: calc_act
+    left: "1"
+    right: "1"
+    same: true
+    hard: false
+  - kit: d3_ok
+    kind: calc_act
+    left: "2"
+    right: "2"
+    same: true
+    hard: false
+  - kit: d3_ok
+    kind: calc_act
+    left: "3"
+    right: "3"
+    same: true
+    hard: false
+  - kit: d3_ok
+    kind: calc_act
+    left: "4"
+    right: "4"
+    same: true
+    hard: false
+  - kit: d3_ok
+    kind: calc_act
+    left: "5"
+    right: "5"
+    same: true
+    hard: false
+
+  # calc_act: трудные отрицательные
+  - kit: d3_ok
+    kind: calc_act
+    left: "1"
+    right: "2"
+    same: false
+    hard: true
+  - kit: d3_ok
+    kind: calc_act
+    left: "2"
+    right: "3"
+    same: false
+    hard: true
+  - kit: d3_ok
+    kind: calc_act
+    left: "3"
+    right: "4"
+    same: false
+    hard: true
+  - kit: d3_ok
+    kind: calc_act
+    left: "4"
+    right: "5"
+    same: false
+    hard: true
+  - kit: d3_ok
+    kind: calc_act
+    left: "1"
+    right: "5"
+    same: false
+    hard: true
+
+  # calc_fin
+  - kit: d3_ok
+    kind: calc_fin
+    left: "1"
+    right: "1"
+    same: true
+    hard: false
+  - kit: d3_ok
+    kind: calc_fin
+    left: "2"
+    right: "2"
+    same: true
+    hard: false
+  - kit: d3_ok
+    kind: calc_fin
+    left: "3"
+    right: "3"
+    same: true
+    hard: false
+
+  # calc_fin: трудные отрицательные
+  - kit: d3_ok
+    kind: calc_fin
+    left: "1"
+    right: "2"
+    same: false
+    hard: true
+  - kit: d3_ok
+    kind: calc_fin
+    left: "2"
+    right: "3"
+    same: false
+    hard: true
+
+  # docref_primary
+  - kit: d3_ok
+    kind: docref_primary
+    left: "SIAL-01"
+    right: "SIAL-01"
+    same: true
+    hard: false
+  - kit: d3_ok
+    kind: docref_primary
+    left: "20.05.2026"
+    right: "20.05.2026"
+    same: true
+    hard: false
+
+  # docref_primary: трудные отрицательные
+  - kit: d3_ok
+    kind: docref_primary
+    left: "SIAL-01"
+    right: "20.05.2026"
+    same: false
+    hard: true
+  - kit: d3_ok
+    kind: docref_primary
+    left: "2026041601"
+    right: "23.04.2026"
+    same: false
+    hard: true
+
+  # ===== Договор 3, комплект с ошибками (d3_err) =====
+  # calc_act (УПД с ошибками имеет одну сводную строку → right: "1" для всех)
+  - kit: d3_err
+    kind: calc_act
+    left: "1"
+    right: "1"
+    same: true
+    hard: false
+  - kit: d3_err
+    kind: calc_act
+    left: "2"
+    right: "1"
+    same: true
+    hard: false
+  - kit: d3_err
+    kind: calc_act
+    left: "3"
+    right: "1"
+    same: true
+    hard: false
+  - kit: d3_err
+    kind: calc_act
+    left: "4"
+    right: "1"
+    same: true
+    hard: false
+  - kit: d3_err
+    kind: calc_act
+    left: "5"
+    right: "1"
+    same: true
+    hard: false
+
+  # calc_fin
+  - kit: d3_err
+    kind: calc_fin
+    left: "1"
+    right: "1"
+    same: true
+    hard: false
+  - kit: d3_err
+    kind: calc_fin
+    left: "2"
+    right: "2"
+    same: true
+    hard: false
+  - kit: d3_err
+    kind: calc_fin
+    left: "3"
+    right: "3"
+    same: true
+    hard: false
+  - kit: d3_err
+    kind: calc_fin
+    left: "4"
+    right: "4"
+    same: true
+    hard: false
+  - kit: d3_err
+    kind: calc_fin
+    left: "5"
+    right: "5"
+    same: true
+    hard: false
+
+  # docref_primary
+  - kit: d3_err
+    kind: docref_primary
+    left: "SIAL-01"
+    right: "SIAL-01"
+    same: true
+    hard: false
+  - kit: d3_err
+    kind: docref_primary
+    left: "20.05.2026"
+    right: "20.05.2026"
+    same: true
+    hard: false
+  - kit: d3_err
+    kind: docref_primary
+    left: "2026041601"
+    right: "2026041601"
+    same: true
+    hard: false
+  - kit: d3_err
+    kind: docref_primary
+    left: "1"
+    right: "1"
+    same: true
+    hard: false
+  - kit: d3_err
+    kind: docref_primary
+    left: "2"
+    right: "2"
+    same: true
+    hard: false
+  - kit: d3_err
+    kind: docref_primary
+    left: "3"
+    right: "3"
+    same: true
+    hard: false

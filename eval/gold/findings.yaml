@@ -1,0 +1,612 @@
+findings:
+  # Договор 1 (CRM, ноябрь 2025) - 27 записей
+  - id: Д1-01
+    kit: d1_err
+    doc: акт
+    page: 2
+    type: B
+    channel: text
+    basis: С
+    text: Количество писем 11, подтверждено 6
+    core: true
+    check_id: B02
+
+  - id: Д1-02
+    kit: d1_err
+    doc: акт
+    page: 2
+    type: B
+    channel: text
+    basis: С
+    text: Стоимость 302 500 вместо 165 000, итоги
+    core: true
+    check_id: B02
+
+  - id: Д1-03
+    kit: d1_err
+    doc: счёт
+    page: null
+    type: B
+    channel: text
+    basis: МР
+    text: Сумма 612 816,94 при 596 500 в акте
+    core: true
+    check_id: B01
+
+  - id: Д1-04
+    kit: d1_err
+    doc: счёт
+    page: null
+    type: C
+    channel: text
+    basis: С
+    text: «За октябрь» вместо ноября
+    core: true
+    check_id: C01
+
+  - id: Д1-05
+    kit: d1_err
+    doc: счёт
+    page: null
+    type: C
+    channel: text
+    basis: МР, с. 9
+    text: Дата 10 ноября, раньше конца периода
+    core: true
+    check_id: C01
+
+  - id: Д1-06
+    kit: d1_err
+    doc: со
+    page: null
+    type: D
+    channel: image
+    basis: Р 4.4
+    text: Нет раздела по п. 3.2 ТЗ, а в ФО он заявлен
+    core: false
+    check_id: null
+
+  - id: Д1-07
+    kit: d1_err
+    doc: со
+    page: 3
+    type: G
+    channel: image
+    basis: Р 6.1
+    text: Период на скриншоте 01.10–31.10.2025
+    core: true
+    check_id: G01
+
+  - id: Д1-08
+    kit: d1_err
+    doc: со
+    page: 4
+    type: G
+    channel: image
+    basis: Р 6.1
+    text: Декабрьские даты в таблице на скриншоте
+    core: true
+    check_id: G01
+
+  - id: Д1-09
+    kit: d1_err
+    doc: со
+    page: 5
+    type: B
+    channel: image
+    basis: С
+    text: «11 рассылок», подтверждено 6
+    core: true
+    check_id: B02
+
+  - id: Д1-10
+    kit: d1_err
+    doc: со
+    page: 5
+    type: C
+    channel: image
+    basis: С
+    text: «В окябре» вместо ноября
+    core: true
+    check_id: C01
+
+  - id: Д1-11
+    kit: d1_err
+    doc: со
+    page: 10
+    type: G
+    channel: image
+    basis: Р 6.1
+    text: Период на скриншоте 01.09–30.09.2025
+    core: true
+    check_id: G01
+
+  - id: Д1-12
+    kit: d1_err
+    doc: со
+    page: 11
+    type: G
+    channel: image
+    basis: Р 6.1
+    text: Время «12:200» на фото
+    core: true
+    check_id: G02
+
+  - id: Д1-13
+    kit: d1_err
+    doc: фо
+    page: 2
+    type: B
+    channel: text
+    basis: МР, с. 39
+    text: Неверные страницы первички
+    core: true
+    check_id: B05
+
+  - id: Д1-14
+    kit: d1_err
+    doc: фо
+    page: 2
+    type: B
+    channel: text
+    basis: С
+    text: 175 000 при 180 000 по счёту-фактуре
+    core: true
+    check_id: B06
+
+  - id: Д1-15
+    kit: d1_err
+    doc: фо
+    page: 2
+    type: B
+    channel: text
+    basis: МР, с. 39
+    text: Дата справки 28.11 при 15.12 в самой справке
+    core: true
+    check_id: B04
+
+  - id: Д1-16
+    kit: d1_err
+    doc: фо
+    page: 2
+    type: D
+    channel: text
+    basis: Д (ТЗ 3.1.1)
+    text: Анализ продуктов не предусмотрен в периоде
+    core: false
+    check_id: null
+
+  - id: Д1-17
+    kit: d1_err
+    doc: фо
+    page: [2, 6]
+    type: A
+    channel: text
+    basis: С
+    text: Строки 2–7 дают 597 000, в справке 436 100
+    core: true
+    check_id: A01
+
+  - id: Д1-18
+    kit: d1_err
+    doc: фо
+    page: [3, 4]
+    type: C
+    channel: text
+    basis: С
+    text: Табель за октябрь
+    core: true
+    check_id: C01
+
+  - id: Д1-19
+    kit: d1_err
+    doc: фо
+    page: 5
+    type: B
+    channel: text
+    basis: С
+    text: Заявка № 4 в названии, № 5 в тексте
+    core: false
+    check_id: null
+
+  - id: Д1-20
+    kit: d1_err
+    doc: фо
+    page: 6
+    type: D
+    channel: text
+    basis: Д (разд. 2)
+    text: Прибыль 5 %, не предусмотренная договором
+    core: false
+    check_id: null
+
+  - id: Д1-21
+    kit: d1_err
+    doc: фо
+    page: 7
+    type: C
+    channel: text
+    basis: С
+    text: Платёжка по зарплате за октябрь
+    core: true
+    check_id: C02
+
+  - id: Д1-22
+    kit: d1_err
+    doc: фо
+    page: 8
+    type: C
+    channel: text
+    basis: С
+    text: Платёжка по налогу за октябрь
+    core: true
+    check_id: C02
+
+  - id: Д1-23
+    kit: d1_err
+    doc: фо
+    page: 9
+    type: B
+    channel: text
+    basis: С
+    text: Счёт-оферта 2024 года вместо указанного в таблице
+    core: true
+    check_id: B04
+
+  - id: Д1-24
+    kit: d1_err
+    doc: фо
+    page: 11
+    type: E
+    channel: text
+    basis: Р 5.9
+    text: Нет платёжки к счёту
+    core: true
+    check_id: E01
+
+  - id: Д1-25
+    kit: d1_err
+    doc: фо
+    page: 14
+    type: E
+    channel: text
+    basis: Р 5.9
+    text: Платёжка ссылается на счёт, которого нет в отчёте
+    core: true
+    check_id: E01
+
+  - id: Д1-26
+    kit: d1_err
+    doc: фо
+    page: 15
+    type: C
+    channel: text
+    basis: С
+    text: Платёжка за сентябрь и октябрь
+    core: true
+    check_id: C01
+
+  - id: Д1-27
+    kit: d1_err
+    doc: фо
+    page: 16
+    type: B
+    channel: text
+    basis: С
+    text: В письме 176 716,94 вместо 180 000
+    core: true
+    check_id: B06
+
+  # Договор 2 (поддержка ЛК, март 2025) - 8 записей
+  - id: Д2-01
+    kit: d2_err
+    doc: акт
+    page: 1
+    type: H
+    channel: text
+    basis: Д (форма акта)
+    text: Шапка «Приложение № 4 к Договору»
+    core: false
+    check_id: null
+
+  - id: Д2-02
+    kit: d2_err
+    doc: акт
+    page: 1
+    type: H
+    channel: text
+    basis: МР, с. 5
+    text: «Оказание услуги» вместо «услуг»
+    core: false
+    check_id: null
+
+  - id: Д2-03
+    kit: d2_err
+    doc: со
+    page: 1
+    type: F
+    channel: text
+    basis: Р 4.2, МР с. 13
+    text: Титул без грифов согласования и утверждения
+    core: false
+    check_id: null
+
+  - id: Д2-04
+    kit: d2_err
+    doc: со
+    page: 2
+    type: F
+    channel: text
+    basis: Р 4.3.1
+    text: Содержание не по пунктам 4.1–4.6 ТЗ
+    core: false
+    check_id: null
+
+  - id: Д2-05
+    kit: d2_err
+    doc: со
+    page: null
+    type: D
+    channel: mixed
+    basis: Р 4.4
+    text: Раскрыт только п. 4.1 ТЗ, изображений нет
+    core: false
+    check_id: null
+
+  - id: Д2-06
+    kit: d2_err
+    doc: со
+    page: null
+    type: D
+    channel: text
+    basis: Р 4.7 (редакция из договора)
+    text: Не иллюстрирует услуги
+    core: false
+    check_id: null
+
+  - id: Д2-07
+    kit: d2_err
+    doc: фо
+    page: 1
+    type: F
+    channel: text
+    basis: Р 5.2, МР с. 38
+    text: Титул без грифа исполнителя
+    core: false
+    check_id: null
+
+  - id: Д2-08
+    kit: d2_err
+    doc: фо
+    page: [3, 5]
+    type: B
+    channel: image
+    basis: МР, с. 39
+    text: Номер табеля с лишним или недостающим нулём
+    core: true
+    check_id: B04
+
+  # Договор 3 (SIAL China 2026) - 10 записей
+  - id: Д3-01
+    kit: d3_err
+    doc: упд
+    page: 2
+    type: B
+    channel: text
+    basis: Д (калькуляция)
+    text: Одна сводная строка вместо пяти наименований
+    core: true
+    check_id: B03
+
+  - id: Д3-02
+    kit: d3_err
+    doc: упд
+    page: 2
+    type: B
+    channel: text
+    basis: Д
+    text: «усл. ед» вместо кв.м. и услуги
+    core: true
+    check_id: B03
+
+  - id: Д3-03
+    kit: d3_err
+    doc: упд
+    page: 2
+    type: B
+    channel: text
+    basis: Д
+    text: Количество 1 вместо 126, 42, 84, 1, 20
+    core: true
+    check_id: B03
+
+  - id: Д3-04
+    kit: d3_err
+    doc: упд
+    page: 2
+    type: B
+    channel: text
+    basis: Д
+    text: Нет построчных сумм калькуляции
+    core: true
+    check_id: B03
+
+  - id: Д3-05
+    kit: d3_err
+    doc: со
+    page: 16
+    type: G
+    channel: text
+    basis: Р 6.1, ТЗ 1.5
+    text: Дата фото 09.05.2026 при выставке 18–20.05
+    core: true
+    check_id: G01
+
+  - id: Д3-06
+    kit: d3_err
+    doc: фо
+    page: 3
+    type: F
+    channel: text
+    basis: Р 5.3.2
+    text: Одна строка вместо пяти, нумерация не по калькуляции
+    core: true
+    check_id: B03
+
+  - id: Д3-07
+    kit: d3_err
+    doc: фо
+    page: 3
+    type: B
+    channel: text
+    basis: Р 5.3.2
+    text: Единица «Мероприятие»
+    core: true
+    check_id: B03
+
+  - id: Д3-08
+    kit: d3_err
+    doc: фо
+    page: 3
+    type: B
+    channel: text
+    basis: Р 5.3.2
+    text: Стоимость в юанях, без построчных сумм
+    core: true
+    check_id: B03
+
+  - id: Д3-09
+    kit: d3_err
+    doc: фо
+    page: 3
+    type: B
+    channel: text
+    basis: МР, с. 39
+    text: Страницы «3-18», первичка на 4–18
+    core: true
+    check_id: B05
+
+  - id: Д3-10
+    kit: d3_err
+    doc: фо
+    page: [13, 14]
+    type: E
+    channel: mixed
+    basis: нормы нет
+    text: Нет курса пересчёта
+    core: true
+    check_id: E02
+
+# Находки сверх эталона
+extra_findings:
+  - id: Д1-EX-01
+    kit: d1_err
+    doc: акт
+    page: null
+    type: C
+    channel: text
+    basis: Д
+    text: Фактический срок «01–31 декабря 2025» при периоде 01–30.11.2025
+    core: true
+    check_id: C01
+
+  - id: Д1-EX-02
+    kit: d1_err
+    doc: со
+    page: null
+    type: D
+    channel: image
+    basis: Р 4.4
+    text: Нет раздела СО по п. 3.4 ТЗ (тот же случай, что п. 3.2 из эталона)
+    core: false
+    check_id: null
+
+  - id: Д1-EX-03
+    kit: d1_err
+    doc: фо
+    page: null
+    type: F
+    channel: text
+    basis: Р 5.3.2
+    text: Нумерация строк финансовой таблицы 1–7 вместо номеров калькуляции
+    core: true
+    check_id: B03
+
+  - id: Д1-EX-05
+    kit: d1_err
+    doc: акт
+    page: 1
+    type: B
+    channel: text
+    basis: Д (ДС № 1, п. 1.2, 1.8)
+    text: Графа «Предусмотрено договором» (с. 1–2) и п. 5.1 (с. 2) по старой калькуляции, итог 7 671 500, при калькуляции ДС № 1 на 8 076 500; расходятся строки 1, 3, 4.1, 4.2, 5, 8
+    core: true
+    check_id: B03
+
+  - id: Д1-EX-04
+    kit: d1_err
+    doc: фо
+    page: null
+    type: D
+    channel: text
+    basis: Д
+    text: CTOR «0,11 %» при пороге ТЗ не менее 10 %; прибыль «5 %» посчитана неверно
+    core: false
+    check_id: null
+
+  - id: Д2-EX-01
+    kit: d2_err
+    doc: акт
+    page: null
+    type: B
+    channel: text
+    basis: Д
+    text: В п. 5.3 лишняя сумма, в принятой версии убрана
+    core: false
+    check_id: null
+
+  # Запись системы на принятом пакете, подтверждённая ручной сверкой 16 декабря 2026
+  # (docs/calibration.md, раздел «Ручная сверка записей на принятых пакетах»).
+  - id: Д2-EX-02
+    kit: d2_ok
+    doc: фо
+    page: 8
+    type: C
+    channel: text
+    basis: С
+    text: Платёж налога раньше окна отчётного месяца
+    core: true
+    check_id: C02
+
+  - id: Д3-EX-01
+    kit: d3_err
+    doc: null
+    page: null
+    type: B
+    channel: text
+    basis: Д
+    text: Дата договора 18.03 против 24.03
+    core: true
+    check_id: B07
+
+  - id: Д3-EX-02
+    kit: d3_err
+    doc: фо
+    page: null
+    type: G
+    channel: text
+    basis: Д
+    text: Доверенность от 18 мая при передаче контактов в марте
+    core: false
+    check_id: null
+
+  - id: Д3-EX-03
+    kit: d3_err
+    doc: упд
+    page: null
+    type: F
+    channel: text
+    basis: Р
+    text: УПД представлен неподписанным предпросмотром без первого листа
+    core: false
+    check_id: null

@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<title>Отчёт по комплекту {{ kit_id }}</title>
+<style>
+  body { font-family: system-ui, sans-serif; margin: 2rem auto; max-width: 70rem; padding: 0 1rem; color: #1d1d1f; }
+  header { border-bottom: 1px solid #ccc; margin-bottom: 1rem; }
+  h1 { font-size: 1.5rem; }
+  h2 { font-size: 1.25rem; margin-top: 2rem; }
+  h3 { font-size: 1.05rem; margin: 1.25rem 0 0.5rem; color: #333; }
+  h4 { font-size: 1rem; margin: 0 0 0.5rem; }
+  #filters { border: 1px solid #ddd; border-radius: 4px; padding: 0.5rem 1rem; margin: 1rem 0; }
+  #filters label { margin-right: 1rem; white-space: nowrap; }
+  .finding { border: 1px solid #ddd; border-left: 4px solid #999; border-radius: 4px; padding: 0.75rem 1rem; margin: 0.75rem 0; }
+  .finding[data-severity="high"] { border-left-color: #c62828; }
+  .finding[data-severity="medium"] { border-left-color: #ef6c00; }
+  .finding[data-severity="low"] { border-left-color: #2e7d32; }
+  .meta { color: #555; font-size: 0.9rem; margin: 0 0 0.5rem; }
+  table { border-collapse: collapse; width: 100%; margin: 0.5rem 0; font-size: 0.95rem; }
+  th, td { border: 1px solid #ddd; padding: 0.3rem 0.5rem; text-align: left; vertical-align: top; }
+  th { background: #f5f5f5; }
+  .quote { font-family: ui-monospace, monospace; font-size: 0.9rem; }
+  .norm, .recommendation { margin: 0.25rem 0; }
+  details { margin: 0.25rem 0; }
+  details img { max-width: 100%; border: 1px solid #ccc; margin-top: 0.25rem; }
+  .empty { color: #555; }
+</style>
+</head>
+<body>
+<header>
+  <h1>Отчёт по комплекту {{ kit_id }}</h1>
+  <p>Сформирован {{ created }}. Модель: {{ model or "не указана" }}.</p>
+  <p>Замечаний: {{ buckets[0].count }}. Проверить вручную: {{ buckets[1].count }}. Пропущено проверок: {{ skipped | length }}.</p>
+  <p><a href="extracted.html">Что извлечено из документов</a></p>
+</header>
+<fieldset id="filters">
+  <legend>Показывать</legend>
+  <p>Критичность:
+  {% for value, label in severities %}
+    <label><input type="checkbox" data-filter="severity" value="{{ value }}" checked> {{ label }}</label>
+  {% endfor %}
+  </p>
+  {% if types %}
+  <p>Тип:
+  {% for value in types %}
+    <label><input type="checkbox" data-filter="type" value="{{ value }}" checked> {{ value }}</label>
+  {% endfor %}
+  </p>
+  {% endif %}
+</fieldset>
+{% for bucket in buckets %}
+<section id="{{ bucket.key }}" data-bucket="{{ bucket.key }}">
+  <h2>{{ bucket.title }}</h2>
+  {% if bucket.groups %}
+  {% for group in bucket.groups %}
+  <div class="group" data-doc="{{ group.doc }}">
+    <h3>{{ group.title }}</h3>
+    {% for f in group.items %}
+    <article class="finding" data-id="{{ f.id }}" data-check="{{ f.check_id }}" data-type="{{ f.type }}" data-severity="{{ f.severity }}">
+      <h4>{{ f.message }}</h4>
+      <p class="meta">Тип {{ f.type }}, проверка {{ f.check_id }}. Критичность: {{ f.severity_label }}. Уверенность: {{ f.confidence }}.</p>
+      <table>
+        <thead><tr><th>Что сравнивается</th><th>Значение</th><th>Цитата</th><th>Где</th></tr></thead>
+        <tbody>
+        {% for s in f.sides %}
+          <tr class="side"><td>{{ s.label }}</td><td>{{ s.value }}</td><td class="quote">{{ s.quote }}</td><td>{{ s.place }}</td></tr>
+        {% endfor %}
+        </tbody>
+      </table>
+      <p class="norm">Основание: {{ f.norm }}.</p>
+      {% if f.recommendation %}<p class="recommendation">Рекомендация: {{ f.recommendation }}</p>{% endif %}
+      {% for image in f.images %}
+      <details>
+        <summary>Страница {{ image.file }}, с. {{ image.page }}: место выделено рамкой</summary>
+        <img src="{{ image.src }}" alt="{{ image.file }}, с. {{ image.page }}" loading="lazy">
+      </details>
+      {% endfor %}
+    </article>
+    {% endfor %}
+  </div>
+  {% endfor %}
+  {% else %}
+  <p class="empty">Записей нет.</p>
+  {% endif %}
+</section>
+{% endfor %}
+<section id="skipped">
+  <h2>Пропущенные проверки</h2>
+  {% if skipped %}
+  <ul>
+  {% for s in skipped %}
+    <li>{{ s.check_id }}: {{ s.reason }}</li>
+  {% endfor %}
+  </ul>
+  {% else %}
+  <p>Все проверки выполнены.</p>
+  {% endif %}
+</section>
+<script>
+  function applyFilters() {
+    const chosen = (kind) => new Set(
+      Array.from(document.querySelectorAll('input[data-filter="' + kind + '"]:checked'), (input) => input.value)
+    );
+    const severities = chosen("severity");
+    const types = chosen("type");
+    const hasTypes = document.querySelector('input[data-filter="type"]') !== null;
+    document.querySelectorAll("article.finding").forEach((article) => {
+      const typeShown = !hasTypes || types.has(article.dataset.type);
+      article.hidden = !(severities.has(article.dataset.severity) && typeShown);
+    });
+  }
+  document.querySelectorAll("input[data-filter]").forEach((input) => input.addEventListener("change", applyFilters));
+</script>
+</body>
+</html>

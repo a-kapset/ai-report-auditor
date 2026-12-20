@@ -1,0 +1,133 @@
+# Настройки для тестов и срезов: проверки включены. Блок своей проверки
+# добавляет её автор, с режимом и списком из пояснений раздела 6 архитектуры.
+
+common:
+  confidence_threshold: 0.5
+
+checks:
+  A01_arithmetic:
+    mode: "on"
+    severity: high
+    bucket: findings
+    recommendation: "Сверьте стоимость строки с произведением цены и количества либо ставки и часов."
+    params:
+      line_tolerance: "0.01"
+      total_tolerance: "0.01"
+  B01_totals:
+    mode: "on"
+    severity: high
+    bucket: findings
+    recommendation: "Сверьте итоговые суммы в акте или УПД, счёте и финансовой таблице."
+    params:
+      tolerance: "0.01"
+  B02_rows:
+    mode: "on"
+    severity: high
+    bucket: findings
+    recommendation: "Сверьте количество и стоимость строки в акте или УПД, содержательном и финансовом отчётах."
+    params:
+      tolerance: "0.01"
+  B03_calculation:
+    mode: "on"
+    severity: high
+    bucket: findings
+    recommendation: "Приведите строки документа в соответствие с калькуляцией договора: состав строк, наименования, единицы, количество, суммы и валюту."
+    params:
+      tolerance: "0.01"
+      # Со скольких строк расхождение плановой графы идёт одной записью «вручную».
+      many_rows: 2
+      currency: "RUB"
+      # Равнозначные записи единиц: сравниваются без регистра, точек, пробелов и дефисов.
+      unit_synonyms:
+        - ["шт", "штука", "штуки", "штук"]
+        - ["чел", "человек"]
+        - ["ч", "час", "часа", "часов"]
+        - ["мес", "месяц", "месяца", "месяцев"]
+        - ["усл", "услуга", "услуги"]
+        - ["компл", "комплект"]
+  B04_primary_refs:
+    mode: "on"
+    severity: medium
+    bucket: findings
+    recommendation: "Сверьте названный первичный документ и его реквизиты в финансовой таблице."
+    params:
+      severity_not_found: high
+  B05_primary_pages:
+    mode: "on"
+    severity: medium
+    bucket: findings
+    recommendation: "Сверьте номера страниц финансовой таблицы с началом и границами приложений."
+  B06_primary_amounts:
+    mode: "on"
+    severity: medium
+    bucket: findings
+    recommendation: "Сверьте подтверждённые фактические затраты с суммами первичных документов в той же валюте."
+    params:
+      tolerance: "0.01"
+      primary_kinds: [vat_invoice, act]
+  B09_min_rule:
+    mode: "on"
+    severity: medium
+    bucket: findings
+    recommendation: "Проверьте сумму к зачёту: по каждой строке принимается меньшая из сумм калькуляции и факта, итог акта или УПД равен сумме меньших."
+    params:
+      tolerance: "0.01"
+      currency: "RUB"
+  C01_periods:
+    mode: "on"
+    severity: medium
+    bucket: findings
+    recommendation: "Сверьте названный период или дату счёта исполнителя с отчётным периодом."
+  C02_payment_windows:
+    mode: "on"
+    severity: medium
+    bucket: manual
+    recommendation: "Проверьте месяц в назначении платежа и дату по окну отчётного месяца."
+    params:
+      advance_start_day: 16
+      salary_end_day: 15
+      tax_contributions_end_day: 28
+  B07_contract_details:
+    mode: "on"
+    severity: medium
+    bucket: findings
+    recommendation: "Сверьте номер и дату договора по указанным фрагментам документов."
+  E01_invoice_payments:
+    mode: "on"
+    severity: high
+    bucket: findings
+    recommendation: "Сверьте счёт с назначением платежа или гарантийным письмом об оплате."
+    params:
+      payment_substitutes: [letter]
+  E02_exchange_rate:
+    mode: "on"
+    severity: high
+    bucket: findings
+    recommendation: "Проверьте наличие документа с курсом пересчёта валютного расхода."
+    params:
+      currency: "RUB"
+  # Список findings здесь задан, чтобы тесты отличали обычную запись от записи «вручную»
+  # при расхождении каналов; в rules/rules.yaml у G01, G02 и I01 список manual.
+  G01_image_dates:
+    mode: "on"
+    severity: medium
+    bucket: findings
+    recommendation: "Проверьте даты и периоды на изображении: они должны попадать в период оказания услуг или срок мероприятия."
+    params:
+      suppress_if_inside: false
+      disagreement_confidence: 0.5
+  G02_impossible_stamps:
+    mode: "on"
+    severity: medium
+    bucket: findings
+    recommendation: "Проверьте дату и время съёмки на изображении: запись невозможна."
+    params:
+      disagreement_confidence: 0.5
+  I01_duplicate_images:
+    mode: "on"
+    severity: medium
+    bucket: findings
+    recommendation: "Проверьте, не повторяется ли одно изображение в отчёте."
+    params:
+      phash_distance: 6
+      text_ratio: 0.9

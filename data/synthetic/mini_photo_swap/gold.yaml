@@ -1,0 +1,10 @@
+- id: mini_photo_swap-1
+  kit: mini_photo_swap
+  doc: со
+  page: 1
+  type: G
+  channel: image
+  basis: Р 6.1
+  text: Дата на фото 15.09.2026 вне отчётного периода с 01.10.2026 по 31.10.2026.
+  core: true
+  check_id: G01

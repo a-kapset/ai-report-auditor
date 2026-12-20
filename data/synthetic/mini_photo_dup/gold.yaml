@@ -1,0 +1,10 @@
+- id: mini_photo_dup-1
+  kit: mini_photo_dup
+  doc: со
+  page: 1
+  type: I
+  channel: image
+  basis: С
+  text: 'Рисунок 2 в разделе 4 повторяет рисунок 1 из раздела 3: одно изображение приложено к разным пунктам отчёта.'
+  core: true
+  check_id: I01
