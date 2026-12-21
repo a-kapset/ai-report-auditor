@@ -8,6 +8,8 @@
 
 Видео с демонстрацией работы: [docs/assets/Demo.mov](docs/assets/Demo.mov), 23 МБ. GitHub не показывает файл в браузере, он скачивается по ссылке View raw.
 
+Презентация для защиты: [docs/assets/ai-report-auditor.pptx](docs/assets/ai-report-auditor.pptx). Если GitHub её не показывает, она скачивается по ссылке View raw.
+
 ## Результаты
 
 Замер на шести выданных пакетах: три принятых и три с ошибками, эталон из 45 замечаний проверяющих. Подробности в [docs/calibration.md](docs/calibration.md).
